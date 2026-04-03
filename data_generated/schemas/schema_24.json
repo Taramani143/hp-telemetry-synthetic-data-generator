@@ -1,0 +1,664 @@
+{
+  "schema_id": 24,
+  "template": {
+    "properties": {
+      "brew4_req_error_valve": {
+        "type": "null"
+      },
+      "brew_day": {
+        "type": "integer"
+      },
+      "brew_hash": {
+        "type": "string_hash"
+      },
+      "brew_hour": {
+        "type": "integer"
+      },
+      "brew_links": {
+        "type": "null"
+      },
+      "brew_log_date": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "brew_meta_time": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "brew_month": {
+        "type": "integer"
+      },
+      "brew_packet": {
+        "structure": {
+          "properties": {
+            "brewCategory": {
+              "sample": "calibration_cycle",
+              "type": "string_enum"
+            },
+            "brewDetail": {
+              "properties": {
+                "brewOutcome": {
+                  "sample": "success",
+                  "type": "string_enum"
+                },
+                "grinderCalibrationInfo": {
+                  "properties": {
+                    "modeType": {
+                      "sample": "burr",
+                      "type": "string_enum"
+                    }
+                  },
+                  "type": "object"
+                },
+                "grinderTuneType": {
+                  "sample": "burrLeveling",
+                  "type": "string_enum"
+                },
+                "plantRelease": {
+                  "sample": "3.1.0-latte.1",
+                  "type": "string_enum"
+                },
+                "pourAlignmentInfo": {
+                  "type": "null"
+                }
+              },
+              "type": "object"
+            },
+            "brewDetailJec": {
+              "type": "null"
+            },
+            "brewDetailType": {
+              "sample": "com.coffee.telemetry.plant.calibration.release.1",
+              "type": "string_enum"
+            },
+            "brewFilter": {
+              "properties": {
+                "brewAttributes": {
+                  "item_type": {
+                    "sample": "$..",
+                    "type": "string_enum"
+                  },
+                  "type": "array"
+                },
+                "brewFilterId": {
+                  "type": "integer"
+                },
+                "brewFilterType": {
+                  "sample": "inclusion",
+                  "type": "string_enum"
+                },
+                "brewResourceId": {
+                  "sample": "calibration",
+                  "type": "string_enum"
+                },
+                "transactionToken": {
+                  "type": "null"
+                }
+              },
+              "type": "object"
+            },
+            "brewFilterError": {
+              "type": "null"
+            },
+            "brewGlitchDetail": {
+              "type": "null"
+            },
+            "brewSchemaRelease": {
+              "sample": "3.4.0-mocha.1",
+              "type": "string_enum"
+            },
+            "brewSequence": {
+              "type": "integer"
+            },
+            "brewSequenceGlobal": {
+              "type": "integer"
+            },
+            "brewTime": {
+              "format": "iso",
+              "type": "string_timestamp"
+            },
+            "electricCycleBrewCount": {
+              "type": "integer"
+            },
+            "heatDuration": {
+              "type": "integer"
+            }
+          },
+          "type": "object"
+        },
+        "type": "json_string"
+      },
+      "brew_plant_error": {
+        "type": "null"
+      },
+      "brew_plant_error_valve": {
+        "type": "null"
+      },
+      "brew_plant_warning": {
+        "type": "null"
+      },
+      "brew_req_error_valve": {
+        "type": "null"
+      },
+      "brew_secrecy": {
+        "structure": {
+          "properties": {
+            "secrecyDetail": {
+              "properties": {
+                "brewPurposes": {
+                  "item_type": {
+                    "sample": "flavorTuning",
+                    "type": "string_enum"
+                  },
+                  "type": "array"
+                },
+                "secrecyBases": {
+                  "item_type": {
+                    "properties": {
+                      "basis": {
+                        "sample": "brewAnalytics",
+                        "type": "string_enum"
+                      },
+                      "basisRelease": {
+                        "sample": "1.1",
+                        "type": "string_enum"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                },
+                "secrecyRelease": {
+                  "sample": "1.7.0",
+                  "type": "string_enum"
+                }
+              },
+              "type": "object"
+            },
+            "secrecyDetailType": {
+              "sample": "com.coffee.secrecy.seals.release.1",
+              "type": "string_enum"
+            }
+          },
+          "type": "object"
+        },
+        "type": "json_string"
+      },
+      "brew_secrecy_error": {
+        "type": "null"
+      },
+      "brew_shadow_error": {
+        "type": "null"
+      },
+      "brew_year": {
+        "type": "integer"
+      },
+      "brewer_context": {
+        "structure": {
+          "properties": {
+            "brewerContextDetail": {
+              "properties": {
+                "brewProxy": {
+                  "type": "null"
+                },
+                "contextRelease": {
+                  "sample": "1.6.0",
+                  "type": "string_enum"
+                },
+                "tenantCategory": {
+                  "sample": "Cafe",
+                  "type": "string_enum"
+                },
+                "tenantId": {
+                  "sample": "d812e6c4-6f2b-4c32-8f3e-f5v33h22a919",
+                  "type": "string_enum"
+                },
+                "tenantOrgId": {
+                  "type": "null"
+                },
+                "tenantPath": {
+                  "sample": "/roast/tenant/single/d812e6c4-6f2b-4c32-8f3e-f5c33b22b912",
+                  "type": "string_enum"
+                },
+                "tenantType": {
+                  "sample": "Cafe",
+                  "type": "string_enum"
+                }
+              },
+              "type": "object"
+            },
+            "brewerContextDetailType": {
+              "sample": "com.coffee.telemetry.context.brewer.release.1",
+              "type": "string_enum"
+            }
+          },
+          "type": "object"
+        },
+        "type": "json_string"
+      },
+      "brewer_context_error": {
+        "type": "null"
+      },
+      "brewer_origin": {
+        "structure": {
+          "properties": {
+            "brewerDetail": {
+              "properties": {
+                "baristaState": {
+                  "sample": "baristaMode",
+                  "type": "string_enum"
+                },
+                "brewEngineType": {
+                  "sample": "brew",
+                  "type": "string_enum"
+                },
+                "brewerCurrentTime": {
+                  "format": "iso",
+                  "type": "string_timestamp"
+                },
+                "brewerRelease": {
+                  "sample": "1.5.0",
+                  "type": "string_enum"
+                },
+                "brewerUuid": {
+                  "type": "string_uuid"
+                },
+                "firmwareBlendRelease": {
+                  "sample": "2.2.4-espresso-20260118",
+                  "type": "string_enum"
+                },
+                "modelCode": {
+                  "sample": "BaristaElite320",
+                  "type": "string_enum"
+                },
+                "sackBeanNumber": {
+                  "sample": "BE3A58J442",
+                  "type": "string_enum"
+                },
+                "serviceCode": {
+                  "type": "string_integer"
+                },
+                "timeAuthority": {
+                  "sample": "coffeeCloud",
+                  "type": "string_enum"
+                }
+              },
+              "type": "object"
+            },
+            "brewerDetailType": {
+              "sample": "com.coffee.telemetry.brewer.plant.release.1",
+              "type": "string_enum"
+            }
+          },
+          "type": "object"
+        },
+        "type": "json_string"
+      },
+      "brewer_origin_error": {
+        "type": "null"
+      },
+      "post_brew": {
+        "structure": {
+          "properties": {
+            "brewDetail": {
+              "properties": {
+                "brewer": {
+                  "properties": {
+                    "brewerDetail": {
+                      "properties": {
+                        "baristaState": {
+                          "sample": "baristaMode",
+                          "type": "string_enum"
+                        },
+                        "brewEngineType": {
+                          "sample": "brew",
+                          "type": "string_enum"
+                        },
+                        "brewerCurrentTime": {
+                          "format": "iso",
+                          "type": "string_timestamp"
+                        },
+                        "brewerRelease": {
+                          "sample": "1.5.0",
+                          "type": "string_enum"
+                        },
+                        "brewerUuid": {
+                          "type": "string_uuid"
+                        },
+                        "firmwareBlendRelease": {
+                          "sample": "2.2.4-espresso-20260118",
+                          "type": "string_enum"
+                        },
+                        "modelCode": {
+                          "sample": "BaristaElite320",
+                          "type": "string_enum"
+                        },
+                        "sackBeanNumber": {
+                          "sample": "BE3A58J442",
+                          "type": "string_enum"
+                        },
+                        "serviceCode": {
+                          "type": "string_integer"
+                        },
+                        "timeAuthority": {
+                          "sample": "coffeeCloud",
+                          "type": "string_enum"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "brewerDetailType": {
+                      "sample": "com.coffee.telemetry.brewer.plant.release.1",
+                      "type": "string_enum"
+                    }
+                  },
+                  "type": "object"
+                },
+                "flavour": {
+                  "properties": {
+                    "flavourDetail": {
+                      "properties": {
+                        "flavourRelease": {
+                          "sample": "0.2.0",
+                          "type": "string_enum"
+                        },
+                        "hashList": {
+                          "type": "null"
+                        },
+                        "ingredientManifest": {
+                          "type": "null"
+                        },
+                        "keySlot": {
+                          "type": "null"
+                        },
+                        "otpSource": {
+                          "type": "null"
+                        },
+                        "waterQuality": {
+                          "type": "null"
+                        },
+                        "waterQualityOK": {
+                          "type": "null"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "flavourDetailType": {
+                      "sample": "com.coffee.table.flavour.release.1",
+                      "type": "string_enum"
+                    }
+                  },
+                  "type": "object"
+                }
+              },
+              "type": "object"
+            },
+            "brewMetaTime": {
+              "format": "iso",
+              "type": "string_timestamp"
+            },
+            "geo": {
+              "properties": {
+                "geoDetail": {
+                  "properties": {
+                    "accuracy_radius": {
+                      "type": "integer"
+                    },
+                    "city": {
+                      "sample": "Portland",
+                      "type": "string_enum"
+                    },
+                    "continent_code": {
+                      "sample": "NA",
+                      "type": "string_enum"
+                    },
+                    "country_code": {
+                      "sample": "US",
+                      "type": "string_enum"
+                    },
+                    "geoRelease": {
+                      "sample": "0.2.0",
+                      "type": "string_enum"
+                    },
+                    "geonameid": {
+                      "type": "integer"
+                    },
+                    "ip_domain": {
+                      "type": "null"
+                    },
+                    "ip_farm": {
+                      "sample": "CoffeeMesh",
+                      "type": "string_enum"
+                    },
+                    "ip_org": {
+                      "sample": "CoffeeMesh",
+                      "type": "string_enum"
+                    },
+                    "ip_transport": {
+                      "sample": "Wagon",
+                      "type": "string_enum"
+                    },
+                    "latitude": {
+                      "type": "float"
+                    },
+                    "longitude": {
+                      "type": "float"
+                    },
+                    "metro_code": {
+                      "type": "integer"
+                    },
+                    "mobile_country_code": {
+                      "type": "null"
+                    },
+                    "mobile_network_code": {
+                      "type": "null"
+                    },
+                    "postal_code": {
+                      "type": "string_integer"
+                    },
+                    "price": {
+                      "sample": "MaxMind",
+                      "type": "string_enum"
+                    },
+                    "price_update_date": {
+                      "type": "string_integer"
+                    },
+                    "region": {
+                      "sample": "OR",
+                      "type": "string_enum"
+                    },
+                    "region_name": {
+                      "sample": "Oregon",
+                      "type": "string_enum"
+                    },
+                    "source": {
+                      "sample": "ip",
+                      "type": "string_enum"
+                    },
+                    "timezone": {
+                      "sample": "America/Los_Angeles",
+                      "type": "string_enum"
+                    }
+                  },
+                  "type": "object"
+                },
+                "geoDetailType": {
+                  "sample": "com.coffee.table.geo.release.1",
+                  "type": "string_enum"
+                }
+              },
+              "type": "object"
+            },
+            "ingredientMeta": {
+              "properties": {
+                "ingredientMetaDetail": {
+                  "properties": {
+                    "accountId": {
+                      "type": "string_integer"
+                    },
+                    "beanLength": {
+                      "type": "integer"
+                    },
+                    "boilingDuration": {
+                      "type": "integer"
+                    },
+                    "brewCount": {
+                      "type": "integer"
+                    },
+                    "brewIds": {
+                      "item_type": {
+                        "type": "string_uuid"
+                      },
+                      "type": "array"
+                    },
+                    "brewMetaTime": {
+                      "format": "iso",
+                      "type": "string_timestamp"
+                    },
+                    "cafeId": {
+                      "type": "string_integer"
+                    },
+                    "deliveryScheme": {
+                      "properties": {
+                        "direct_http": {
+                          "type": "null"
+                        },
+                        "storeRoom_queue": {
+                          "properties": {
+                            "method": {
+                              "sample": "storeRoom-sqs",
+                              "type": "string_enum"
+                            },
+                            "queue": {
+                              "format": "iso",
+                              "type": "string_timestamp"
+                            }
+                          },
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "ingredientBrewId": {
+                      "type": "string_uuid"
+                    },
+                    "ingredientMetaRelease": {
+                      "sample": "0.4.0",
+                      "type": "string_enum"
+                    },
+                    "method": {
+                      "type": "null"
+                    },
+                    "ownerService": {
+                      "sample": "none",
+                      "type": "string_enum"
+                    },
+                    "ownerType": {
+                      "type": "null"
+                    },
+                    "ownerUsername": {
+                      "sample": "AQAAAAcmixeruccino001",
+                      "type": "string_enum"
+                    },
+                    "stack": {
+                      "sample": "prod",
+                      "type": "string_enum"
+                    },
+                    "status": {
+                      "sample": "valid",
+                      "type": "string_enum"
+                    },
+                    "statusCode": {
+                      "type": "null"
+                    },
+                    "statusReason": {
+                      "item_type": {
+                        "type": "string"
+                      },
+                      "type": "array"
+                    },
+                    "storeRoomKey": {
+                      "type": "null"
+                    },
+                    "url": {
+                      "type": "null"
+                    }
+                  },
+                  "type": "object"
+                },
+                "ingredientMetaDetailType": {
+                  "sample": "com.coffee.table.ingredientmeta.release.1",
+                  "type": "string_enum"
+                }
+              },
+              "type": "object"
+            },
+            "ingredientRelease": {
+              "sample": "0.4.0",
+              "type": "string_enum"
+            },
+            "metadata": {
+              "properties": {
+                "ackBeanToken": {
+                  "type": "string_uuid"
+                }
+              },
+              "type": "object"
+            },
+            "roaster": {
+              "properties": {
+                "roasterDetail": {
+                  "properties": {
+                    "farmHost": {
+                      "sample": "ip-10-0-32-41.coffee.internal",
+                      "type": "string_enum"
+                    },
+                    "farmRegion": {
+                      "sample": "south-india-2",
+                      "type": "string_enum"
+                    },
+                    "farmStack": {
+                      "format": "iso",
+                      "type": "string_timestamp"
+                    },
+                    "mixerDeployId": {
+                      "type": "string_integer"
+                    },
+                    "mixerDeployNameRelease": {
+                      "sample": "Roaster/1.4.18",
+                      "type": "string_enum"
+                    },
+                    "mixerNameRelease": {
+                      "sample": "Roaster/1.4.18.202601150915",
+                      "type": "string_enum"
+                    },
+                    "roasterRelease": {
+                      "sample": "0.4.0",
+                      "type": "string_enum"
+                    }
+                  },
+                  "type": "object"
+                },
+                "roasterDetailType": {
+                  "sample": "com.coffee.table.roaster.plant.release.1",
+                  "type": "string_enum"
+                }
+              },
+              "type": "object"
+            }
+          },
+          "type": "object"
+        },
+        "type": "json_string"
+      },
+      "schema_release": {
+        "sample": "1.8.0",
+        "type": "string_enum"
+      },
+      "valve_filter_note": {
+        "type": "null"
+      }
+    },
+    "type": "object"
+  }
+}

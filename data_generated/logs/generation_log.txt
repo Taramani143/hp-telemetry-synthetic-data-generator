@@ -1,0 +1,266 @@
+2026-04-03 12:46:21,496 [INFO] Starting pipeline in [sample] mode. Target size: 10MB.
+2026-04-03 12:46:21,497 [INFO] Parsing inputs and extracting base AST templates...
+2026-04-03 12:46:21,822 [INFO] Successfully generated and exported 50 schemas to data_generated\schemas/
+2026-04-03 12:46:21,823 [INFO] Writing to target file: data_generated\samples\sample_10MB.jsonl (Target Size: 10.00MB)
+2026-04-03 12:46:22,335 [INFO] Done building file data_generated\samples\sample_10MB.jsonl. Total records: 497.
+2026-04-03 12:46:22,335 [INFO] Initializing Validation Phase...
+2026-04-03 12:46:22,533 [INFO] Validation completed. Results saved to validation_report.json.
+2026-04-03 12:46:22,533 [INFO] {
+    "Total Records Analyzed": 497,
+    "Null Sparsity": "54.15%",
+    "UUID Validity": "8121/8121",
+    "JSON-in-string Validity": "1681/1681",
+    "Distinct Schemas Count": 50
+}
+2026-04-03 12:53:45,805 [INFO] Starting pipeline in [full] mode. Target size: 20480MB.
+2026-04-03 12:53:45,806 [INFO] Parsing inputs and extracting base AST templates...
+2026-04-03 12:53:46,202 [INFO] Successfully generated and exported 50 schemas to data_generated\schemas/
+2026-04-03 12:53:46,203 [INFO] Writing to target file: data_generated\raw_data\part_00.jsonl (Target Size: 1024.00MB)
+2026-04-03 12:53:50,516 [INFO] Progress [data_generated\raw_data\part_00.jsonl]: 97.02 MB written.
+2026-04-03 12:53:55,155 [INFO] Progress [data_generated\raw_data\part_00.jsonl]: 193.66 MB written.
+2026-04-03 12:53:59,716 [INFO] Progress [data_generated\raw_data\part_00.jsonl]: 290.65 MB written.
+2026-04-03 12:54:04,471 [INFO] Progress [data_generated\raw_data\part_00.jsonl]: 388.11 MB written.
+2026-04-03 12:54:09,087 [INFO] Progress [data_generated\raw_data\part_00.jsonl]: 484.59 MB written.
+2026-04-03 12:54:13,965 [INFO] Progress [data_generated\raw_data\part_00.jsonl]: 579.11 MB written.
+2026-04-03 12:54:18,285 [INFO] Progress [data_generated\raw_data\part_00.jsonl]: 676.40 MB written.
+2026-04-03 12:54:22,552 [INFO] Progress [data_generated\raw_data\part_00.jsonl]: 774.55 MB written.
+2026-04-03 12:54:27,488 [INFO] Progress [data_generated\raw_data\part_00.jsonl]: 871.44 MB written.
+2026-04-03 12:54:32,023 [INFO] Progress [data_generated\raw_data\part_00.jsonl]: 967.17 MB written.
+2026-04-03 12:54:34,819 [INFO] Done building file data_generated\raw_data\part_00.jsonl. Total records: 52927.
+2026-04-03 12:54:34,819 [INFO] Writing to target file: data_generated\raw_data\part_01.jsonl (Target Size: 1024.00MB)
+2026-04-03 12:54:39,034 [INFO] Progress [data_generated\raw_data\part_01.jsonl]: 98.81 MB written.
+2026-04-03 12:54:43,382 [INFO] Progress [data_generated\raw_data\part_01.jsonl]: 196.74 MB written.
+2026-04-03 12:54:47,613 [INFO] Progress [data_generated\raw_data\part_01.jsonl]: 293.08 MB written.
+2026-04-03 12:54:52,394 [INFO] Progress [data_generated\raw_data\part_01.jsonl]: 390.12 MB written.
+2026-04-03 12:54:57,862 [INFO] Progress [data_generated\raw_data\part_01.jsonl]: 486.63 MB written.
+2026-04-03 12:55:02,487 [INFO] Progress [data_generated\raw_data\part_01.jsonl]: 582.96 MB written.
+2026-04-03 12:55:07,048 [INFO] Progress [data_generated\raw_data\part_01.jsonl]: 680.36 MB written.
+2026-04-03 12:55:13,275 [INFO] Progress [data_generated\raw_data\part_01.jsonl]: 777.88 MB written.
+2026-04-03 12:55:17,377 [INFO] Progress [data_generated\raw_data\part_01.jsonl]: 876.92 MB written.
+2026-04-03 12:55:21,440 [INFO] Progress [data_generated\raw_data\part_01.jsonl]: 972.43 MB written.
+2026-04-03 12:55:24,088 [INFO] Done building file data_generated\raw_data\part_01.jsonl. Total records: 52671.
+2026-04-03 12:55:24,089 [INFO] Writing to target file: data_generated\raw_data\part_02.jsonl (Target Size: 1024.00MB)
+2026-04-03 12:55:28,990 [INFO] Progress [data_generated\raw_data\part_02.jsonl]: 98.13 MB written.
+2026-04-03 12:55:33,069 [INFO] Progress [data_generated\raw_data\part_02.jsonl]: 195.42 MB written.
+2026-04-03 12:55:38,131 [INFO] Progress [data_generated\raw_data\part_02.jsonl]: 292.12 MB written.
+2026-04-03 12:55:42,066 [INFO] Progress [data_generated\raw_data\part_02.jsonl]: 390.10 MB written.
+2026-04-03 12:55:46,196 [INFO] Progress [data_generated\raw_data\part_02.jsonl]: 487.59 MB written.
+2026-04-03 12:55:51,717 [INFO] Progress [data_generated\raw_data\part_02.jsonl]: 582.12 MB written.
+2026-04-03 12:55:55,703 [INFO] Progress [data_generated\raw_data\part_02.jsonl]: 677.91 MB written.
+2026-04-03 12:56:00,453 [INFO] Progress [data_generated\raw_data\part_02.jsonl]: 774.40 MB written.
+2026-04-03 12:56:04,800 [INFO] Progress [data_generated\raw_data\part_02.jsonl]: 871.02 MB written.
+2026-04-03 12:56:09,182 [INFO] Progress [data_generated\raw_data\part_02.jsonl]: 965.54 MB written.
+2026-04-03 12:56:12,066 [INFO] Done building file data_generated\raw_data\part_02.jsonl. Total records: 53070.
+2026-04-03 12:56:12,066 [INFO] Writing to target file: data_generated\raw_data\part_03.jsonl (Target Size: 1024.00MB)
+2026-04-03 12:56:16,887 [INFO] Progress [data_generated\raw_data\part_03.jsonl]: 98.63 MB written.
+2026-04-03 12:56:21,030 [INFO] Progress [data_generated\raw_data\part_03.jsonl]: 194.40 MB written.
+2026-04-03 12:56:25,522 [INFO] Progress [data_generated\raw_data\part_03.jsonl]: 292.45 MB written.
+2026-04-03 12:56:30,100 [INFO] Progress [data_generated\raw_data\part_03.jsonl]: 390.79 MB written.
+2026-04-03 12:56:34,806 [INFO] Progress [data_generated\raw_data\part_03.jsonl]: 487.96 MB written.
+2026-04-03 12:56:40,458 [INFO] Progress [data_generated\raw_data\part_03.jsonl]: 586.23 MB written.
+2026-04-03 12:56:44,962 [INFO] Progress [data_generated\raw_data\part_03.jsonl]: 683.88 MB written.
+2026-04-03 12:56:50,245 [INFO] Progress [data_generated\raw_data\part_03.jsonl]: 782.05 MB written.
+2026-04-03 12:56:54,948 [INFO] Progress [data_generated\raw_data\part_03.jsonl]: 878.45 MB written.
+2026-04-03 12:56:59,331 [INFO] Progress [data_generated\raw_data\part_03.jsonl]: 975.79 MB written.
+2026-04-03 12:57:02,333 [INFO] Done building file data_generated\raw_data\part_03.jsonl. Total records: 52487.
+2026-04-03 12:57:02,334 [INFO] Writing to target file: data_generated\raw_data\part_04.jsonl (Target Size: 1024.00MB)
+2026-04-03 12:57:07,140 [INFO] Progress [data_generated\raw_data\part_04.jsonl]: 97.03 MB written.
+2026-04-03 12:57:11,661 [INFO] Progress [data_generated\raw_data\part_04.jsonl]: 194.17 MB written.
+2026-04-03 12:57:17,715 [INFO] Progress [data_generated\raw_data\part_04.jsonl]: 291.25 MB written.
+2026-04-03 12:57:22,430 [INFO] Progress [data_generated\raw_data\part_04.jsonl]: 389.72 MB written.
+2026-04-03 12:57:27,623 [INFO] Progress [data_generated\raw_data\part_04.jsonl]: 487.74 MB written.
+2026-04-03 12:57:32,123 [INFO] Progress [data_generated\raw_data\part_04.jsonl]: 584.64 MB written.
+2026-04-03 12:57:36,799 [INFO] Progress [data_generated\raw_data\part_04.jsonl]: 682.44 MB written.
+2026-04-03 12:57:40,942 [INFO] Progress [data_generated\raw_data\part_04.jsonl]: 779.25 MB written.
+2026-04-03 12:57:46,064 [INFO] Progress [data_generated\raw_data\part_04.jsonl]: 874.07 MB written.
+2026-04-03 12:57:50,233 [INFO] Progress [data_generated\raw_data\part_04.jsonl]: 970.93 MB written.
+2026-04-03 12:57:52,705 [INFO] Done building file data_generated\raw_data\part_04.jsonl. Total records: 52736.
+2026-04-03 12:57:52,706 [INFO] Writing to target file: data_generated\raw_data\part_05.jsonl (Target Size: 1024.00MB)
+2026-04-03 12:57:57,471 [INFO] Progress [data_generated\raw_data\part_05.jsonl]: 95.62 MB written.
+2026-04-03 12:58:02,409 [INFO] Progress [data_generated\raw_data\part_05.jsonl]: 193.18 MB written.
+2026-04-03 12:58:07,302 [INFO] Progress [data_generated\raw_data\part_05.jsonl]: 292.23 MB written.
+2026-04-03 12:58:12,164 [INFO] Progress [data_generated\raw_data\part_05.jsonl]: 390.14 MB written.
+2026-04-03 12:58:16,753 [INFO] Progress [data_generated\raw_data\part_05.jsonl]: 486.42 MB written.
+2026-04-03 12:58:20,722 [INFO] Progress [data_generated\raw_data\part_05.jsonl]: 581.78 MB written.
+2026-04-03 12:58:26,264 [INFO] Progress [data_generated\raw_data\part_05.jsonl]: 679.29 MB written.
+2026-04-03 12:58:30,806 [INFO] Progress [data_generated\raw_data\part_05.jsonl]: 778.17 MB written.
+2026-04-03 12:58:36,572 [INFO] Progress [data_generated\raw_data\part_05.jsonl]: 874.78 MB written.
+2026-04-03 12:58:41,346 [INFO] Progress [data_generated\raw_data\part_05.jsonl]: 972.33 MB written.
+2026-04-03 12:58:43,607 [INFO] Done building file data_generated\raw_data\part_05.jsonl. Total records: 52653.
+2026-04-03 12:58:43,607 [INFO] Writing to target file: data_generated\raw_data\part_06.jsonl (Target Size: 1024.00MB)
+2026-04-03 12:58:49,394 [INFO] Progress [data_generated\raw_data\part_06.jsonl]: 96.79 MB written.
+2026-04-03 12:58:53,708 [INFO] Progress [data_generated\raw_data\part_06.jsonl]: 194.22 MB written.
+2026-04-03 12:58:56,335 [INFO] Progress [data_generated\raw_data\part_06.jsonl]: 293.00 MB written.
+2026-04-03 12:58:59,602 [INFO] Progress [data_generated\raw_data\part_06.jsonl]: 389.90 MB written.
+2026-04-03 12:59:04,311 [INFO] Progress [data_generated\raw_data\part_06.jsonl]: 485.88 MB written.
+2026-04-03 12:59:09,094 [INFO] Progress [data_generated\raw_data\part_06.jsonl]: 583.21 MB written.
+2026-04-03 12:59:18,452 [INFO] Progress [data_generated\raw_data\part_06.jsonl]: 680.40 MB written.
+2026-04-03 12:59:30,313 [INFO] Progress [data_generated\raw_data\part_06.jsonl]: 778.01 MB written.
+2026-04-03 12:59:43,204 [INFO] Progress [data_generated\raw_data\part_06.jsonl]: 875.88 MB written.
+2026-04-03 12:59:47,225 [INFO] Progress [data_generated\raw_data\part_06.jsonl]: 972.15 MB written.
+2026-04-03 12:59:51,280 [INFO] Done building file data_generated\raw_data\part_06.jsonl. Total records: 52720.
+2026-04-03 12:59:51,280 [INFO] Writing to target file: data_generated\raw_data\part_07.jsonl (Target Size: 1024.00MB)
+2026-04-03 12:59:54,853 [INFO] Progress [data_generated\raw_data\part_07.jsonl]: 96.55 MB written.
+2026-04-03 12:59:58,662 [INFO] Progress [data_generated\raw_data\part_07.jsonl]: 194.98 MB written.
+2026-04-03 13:00:02,576 [INFO] Progress [data_generated\raw_data\part_07.jsonl]: 292.48 MB written.
+2026-04-03 13:00:05,967 [INFO] Progress [data_generated\raw_data\part_07.jsonl]: 388.87 MB written.
+2026-04-03 13:00:09,651 [INFO] Progress [data_generated\raw_data\part_07.jsonl]: 485.64 MB written.
+2026-04-03 13:00:14,022 [INFO] Progress [data_generated\raw_data\part_07.jsonl]: 583.05 MB written.
+2026-04-03 13:00:18,396 [INFO] Progress [data_generated\raw_data\part_07.jsonl]: 682.06 MB written.
+2026-04-03 13:00:22,466 [INFO] Progress [data_generated\raw_data\part_07.jsonl]: 779.06 MB written.
+2026-04-03 13:00:26,189 [INFO] Progress [data_generated\raw_data\part_07.jsonl]: 876.71 MB written.
+2026-04-03 13:00:29,634 [INFO] Progress [data_generated\raw_data\part_07.jsonl]: 973.58 MB written.
+2026-04-03 13:00:31,658 [INFO] Done building file data_generated\raw_data\part_07.jsonl. Total records: 52601.
+2026-04-03 13:00:31,659 [INFO] Writing to target file: data_generated\raw_data\part_08.jsonl (Target Size: 1024.00MB)
+2026-04-03 13:00:36,731 [INFO] Progress [data_generated\raw_data\part_08.jsonl]: 96.57 MB written.
+2026-04-03 13:00:44,021 [INFO] Progress [data_generated\raw_data\part_08.jsonl]: 191.97 MB written.
+2026-04-03 13:00:52,350 [INFO] Progress [data_generated\raw_data\part_08.jsonl]: 288.64 MB written.
+2026-04-03 13:01:01,096 [INFO] Progress [data_generated\raw_data\part_08.jsonl]: 385.89 MB written.
+2026-04-03 13:01:09,459 [INFO] Progress [data_generated\raw_data\part_08.jsonl]: 482.81 MB written.
+2026-04-03 13:01:18,444 [INFO] Progress [data_generated\raw_data\part_08.jsonl]: 580.83 MB written.
+2026-04-03 13:01:26,141 [INFO] Progress [data_generated\raw_data\part_08.jsonl]: 677.28 MB written.
+2026-04-03 13:01:30,260 [INFO] Progress [data_generated\raw_data\part_08.jsonl]: 772.31 MB written.
+2026-04-03 13:01:33,207 [INFO] Progress [data_generated\raw_data\part_08.jsonl]: 869.51 MB written.
+2026-04-03 13:01:36,035 [INFO] Progress [data_generated\raw_data\part_08.jsonl]: 965.86 MB written.
+2026-04-03 13:01:37,685 [INFO] Done building file data_generated\raw_data\part_08.jsonl. Total records: 53016.
+2026-04-03 13:01:37,685 [INFO] Writing to target file: data_generated\raw_data\part_09.jsonl (Target Size: 1024.00MB)
+2026-04-03 13:01:40,462 [INFO] Progress [data_generated\raw_data\part_09.jsonl]: 97.66 MB written.
+2026-04-03 13:01:43,211 [INFO] Progress [data_generated\raw_data\part_09.jsonl]: 195.32 MB written.
+2026-04-03 13:01:45,919 [INFO] Progress [data_generated\raw_data\part_09.jsonl]: 293.42 MB written.
+2026-04-03 13:01:48,572 [INFO] Progress [data_generated\raw_data\part_09.jsonl]: 388.29 MB written.
+2026-04-03 13:01:52,406 [INFO] Progress [data_generated\raw_data\part_09.jsonl]: 486.92 MB written.
+2026-04-03 13:01:55,015 [INFO] Progress [data_generated\raw_data\part_09.jsonl]: 582.41 MB written.
+2026-04-03 13:01:58,507 [INFO] Progress [data_generated\raw_data\part_09.jsonl]: 680.79 MB written.
+2026-04-03 13:02:01,151 [INFO] Progress [data_generated\raw_data\part_09.jsonl]: 776.57 MB written.
+2026-04-03 13:02:05,428 [INFO] Progress [data_generated\raw_data\part_09.jsonl]: 873.64 MB written.
+2026-04-03 13:02:09,767 [INFO] Progress [data_generated\raw_data\part_09.jsonl]: 970.40 MB written.
+2026-04-03 13:02:11,176 [INFO] Done building file data_generated\raw_data\part_09.jsonl. Total records: 52758.
+2026-04-03 13:02:11,176 [INFO] Writing to target file: data_generated\raw_data\part_10.jsonl (Target Size: 1024.00MB)
+2026-04-03 13:02:14,422 [INFO] Progress [data_generated\raw_data\part_10.jsonl]: 97.15 MB written.
+2026-04-03 13:02:17,000 [INFO] Progress [data_generated\raw_data\part_10.jsonl]: 193.82 MB written.
+2026-04-03 13:02:20,420 [INFO] Progress [data_generated\raw_data\part_10.jsonl]: 291.58 MB written.
+2026-04-03 13:02:22,961 [INFO] Progress [data_generated\raw_data\part_10.jsonl]: 387.79 MB written.
+2026-04-03 13:02:25,646 [INFO] Progress [data_generated\raw_data\part_10.jsonl]: 484.13 MB written.
+2026-04-03 13:02:28,216 [INFO] Progress [data_generated\raw_data\part_10.jsonl]: 579.47 MB written.
+2026-04-03 13:02:30,789 [INFO] Progress [data_generated\raw_data\part_10.jsonl]: 677.46 MB written.
+2026-04-03 13:02:33,349 [INFO] Progress [data_generated\raw_data\part_10.jsonl]: 773.86 MB written.
+2026-04-03 13:02:35,897 [INFO] Progress [data_generated\raw_data\part_10.jsonl]: 868.80 MB written.
+2026-04-03 13:02:38,530 [INFO] Progress [data_generated\raw_data\part_10.jsonl]: 966.39 MB written.
+2026-04-03 13:02:40,061 [INFO] Done building file data_generated\raw_data\part_10.jsonl. Total records: 53033.
+2026-04-03 13:02:40,063 [INFO] Writing to target file: data_generated\raw_data\part_11.jsonl (Target Size: 1024.00MB)
+2026-04-03 13:02:42,647 [INFO] Progress [data_generated\raw_data\part_11.jsonl]: 97.66 MB written.
+2026-04-03 13:02:46,115 [INFO] Progress [data_generated\raw_data\part_11.jsonl]: 193.75 MB written.
+2026-04-03 13:02:48,723 [INFO] Progress [data_generated\raw_data\part_11.jsonl]: 291.03 MB written.
+2026-04-03 13:02:51,269 [INFO] Progress [data_generated\raw_data\part_11.jsonl]: 388.52 MB written.
+2026-04-03 13:02:53,902 [INFO] Progress [data_generated\raw_data\part_11.jsonl]: 486.97 MB written.
+2026-04-03 13:02:56,580 [INFO] Progress [data_generated\raw_data\part_11.jsonl]: 585.18 MB written.
+2026-04-03 13:02:59,214 [INFO] Progress [data_generated\raw_data\part_11.jsonl]: 682.41 MB written.
+2026-04-03 13:03:02,451 [INFO] Progress [data_generated\raw_data\part_11.jsonl]: 778.36 MB written.
+2026-04-03 13:03:06,637 [INFO] Progress [data_generated\raw_data\part_11.jsonl]: 874.03 MB written.
+2026-04-03 13:03:09,175 [INFO] Progress [data_generated\raw_data\part_11.jsonl]: 971.95 MB written.
+2026-04-03 13:03:12,103 [INFO] Done building file data_generated\raw_data\part_11.jsonl. Total records: 52767.
+2026-04-03 13:03:12,103 [INFO] Writing to target file: data_generated\raw_data\part_12.jsonl (Target Size: 1024.00MB)
+2026-04-03 13:03:14,637 [INFO] Progress [data_generated\raw_data\part_12.jsonl]: 96.52 MB written.
+2026-04-03 13:03:18,343 [INFO] Progress [data_generated\raw_data\part_12.jsonl]: 193.71 MB written.
+2026-04-03 13:03:22,405 [INFO] Progress [data_generated\raw_data\part_12.jsonl]: 286.86 MB written.
+2026-04-03 13:03:24,924 [INFO] Progress [data_generated\raw_data\part_12.jsonl]: 383.01 MB written.
+2026-04-03 13:03:28,609 [INFO] Progress [data_generated\raw_data\part_12.jsonl]: 476.83 MB written.
+2026-04-03 13:03:32,427 [INFO] Progress [data_generated\raw_data\part_12.jsonl]: 572.07 MB written.
+2026-04-03 13:03:34,970 [INFO] Progress [data_generated\raw_data\part_12.jsonl]: 668.64 MB written.
+2026-04-03 13:03:38,784 [INFO] Progress [data_generated\raw_data\part_12.jsonl]: 765.23 MB written.
+2026-04-03 13:03:41,422 [INFO] Progress [data_generated\raw_data\part_12.jsonl]: 863.15 MB written.
+2026-04-03 13:03:44,327 [INFO] Progress [data_generated\raw_data\part_12.jsonl]: 958.22 MB written.
+2026-04-03 13:03:46,020 [INFO] Done building file data_generated\raw_data\part_12.jsonl. Total records: 53328.
+2026-04-03 13:03:46,020 [INFO] Writing to target file: data_generated\raw_data\part_13.jsonl (Target Size: 1024.00MB)
+2026-04-03 13:03:48,618 [INFO] Progress [data_generated\raw_data\part_13.jsonl]: 98.36 MB written.
+2026-04-03 13:03:51,118 [INFO] Progress [data_generated\raw_data\part_13.jsonl]: 194.50 MB written.
+2026-04-03 13:03:55,398 [INFO] Progress [data_generated\raw_data\part_13.jsonl]: 291.78 MB written.
+2026-04-03 13:03:59,027 [INFO] Progress [data_generated\raw_data\part_13.jsonl]: 388.19 MB written.
+2026-04-03 13:04:01,739 [INFO] Progress [data_generated\raw_data\part_13.jsonl]: 484.09 MB written.
+2026-04-03 13:04:04,821 [INFO] Progress [data_generated\raw_data\part_13.jsonl]: 581.40 MB written.
+2026-04-03 13:04:07,620 [INFO] Progress [data_generated\raw_data\part_13.jsonl]: 677.77 MB written.
+2026-04-03 13:04:11,581 [INFO] Progress [data_generated\raw_data\part_13.jsonl]: 774.18 MB written.
+2026-04-03 13:04:15,777 [INFO] Progress [data_generated\raw_data\part_13.jsonl]: 870.20 MB written.
+2026-04-03 13:04:19,499 [INFO] Progress [data_generated\raw_data\part_13.jsonl]: 966.56 MB written.
+2026-04-03 13:04:21,138 [INFO] Done building file data_generated\raw_data\part_13.jsonl. Total records: 52975.
+2026-04-03 13:04:21,138 [INFO] Writing to target file: data_generated\raw_data\part_14.jsonl (Target Size: 1024.00MB)
+2026-04-03 13:04:24,043 [INFO] Progress [data_generated\raw_data\part_14.jsonl]: 99.28 MB written.
+2026-04-03 13:04:26,955 [INFO] Progress [data_generated\raw_data\part_14.jsonl]: 195.56 MB written.
+2026-04-03 13:04:29,728 [INFO] Progress [data_generated\raw_data\part_14.jsonl]: 292.12 MB written.
+2026-04-03 13:04:32,641 [INFO] Progress [data_generated\raw_data\part_14.jsonl]: 390.53 MB written.
+2026-04-03 13:04:36,850 [INFO] Progress [data_generated\raw_data\part_14.jsonl]: 487.40 MB written.
+2026-04-03 13:04:39,802 [INFO] Progress [data_generated\raw_data\part_14.jsonl]: 585.22 MB written.
+2026-04-03 13:04:42,824 [INFO] Progress [data_generated\raw_data\part_14.jsonl]: 680.69 MB written.
+2026-04-03 13:04:45,795 [INFO] Progress [data_generated\raw_data\part_14.jsonl]: 777.94 MB written.
+2026-04-03 13:04:50,032 [INFO] Progress [data_generated\raw_data\part_14.jsonl]: 875.92 MB written.
+2026-04-03 13:04:53,510 [INFO] Progress [data_generated\raw_data\part_14.jsonl]: 973.22 MB written.
+2026-04-03 13:04:54,869 [INFO] Done building file data_generated\raw_data\part_14.jsonl. Total records: 52693.
+2026-04-03 13:04:54,870 [INFO] Writing to target file: data_generated\raw_data\part_15.jsonl (Target Size: 1024.00MB)
+2026-04-03 13:04:58,117 [INFO] Progress [data_generated\raw_data\part_15.jsonl]: 97.00 MB written.
+2026-04-03 13:05:00,773 [INFO] Progress [data_generated\raw_data\part_15.jsonl]: 194.59 MB written.
+2026-04-03 13:05:04,041 [INFO] Progress [data_generated\raw_data\part_15.jsonl]: 290.32 MB written.
+2026-04-03 13:05:08,685 [INFO] Progress [data_generated\raw_data\part_15.jsonl]: 387.91 MB written.
+2026-04-03 13:05:11,608 [INFO] Progress [data_generated\raw_data\part_15.jsonl]: 484.01 MB written.
+2026-04-03 13:05:15,652 [INFO] Progress [data_generated\raw_data\part_15.jsonl]: 581.22 MB written.
+2026-04-03 13:05:20,053 [INFO] Progress [data_generated\raw_data\part_15.jsonl]: 678.23 MB written.
+2026-04-03 13:05:22,957 [INFO] Progress [data_generated\raw_data\part_15.jsonl]: 775.85 MB written.
+2026-04-03 13:05:25,774 [INFO] Progress [data_generated\raw_data\part_15.jsonl]: 874.09 MB written.
+2026-04-03 13:05:28,403 [INFO] Progress [data_generated\raw_data\part_15.jsonl]: 970.91 MB written.
+2026-04-03 13:05:29,793 [INFO] Done building file data_generated\raw_data\part_15.jsonl. Total records: 52639.
+2026-04-03 13:05:29,795 [INFO] Writing to target file: data_generated\raw_data\part_16.jsonl (Target Size: 1024.00MB)
+2026-04-03 13:05:32,578 [INFO] Progress [data_generated\raw_data\part_16.jsonl]: 96.50 MB written.
+2026-04-03 13:05:36,462 [INFO] Progress [data_generated\raw_data\part_16.jsonl]: 192.78 MB written.
+2026-04-03 13:05:40,578 [INFO] Progress [data_generated\raw_data\part_16.jsonl]: 289.76 MB written.
+2026-04-03 13:05:44,992 [INFO] Progress [data_generated\raw_data\part_16.jsonl]: 388.62 MB written.
+2026-04-03 13:05:47,810 [INFO] Progress [data_generated\raw_data\part_16.jsonl]: 485.18 MB written.
+2026-04-03 13:05:52,002 [INFO] Progress [data_generated\raw_data\part_16.jsonl]: 583.03 MB written.
+2026-04-03 13:05:54,649 [INFO] Progress [data_generated\raw_data\part_16.jsonl]: 680.20 MB written.
+2026-04-03 13:05:57,287 [INFO] Progress [data_generated\raw_data\part_16.jsonl]: 778.22 MB written.
+2026-04-03 13:05:59,840 [INFO] Progress [data_generated\raw_data\part_16.jsonl]: 875.14 MB written.
+2026-04-03 13:06:02,502 [INFO] Progress [data_generated\raw_data\part_16.jsonl]: 972.25 MB written.
+2026-04-03 13:06:03,871 [INFO] Done building file data_generated\raw_data\part_16.jsonl. Total records: 52657.
+2026-04-03 13:06:03,871 [INFO] Writing to target file: data_generated\raw_data\part_17.jsonl (Target Size: 1024.00MB)
+2026-04-03 13:06:08,179 [INFO] Progress [data_generated\raw_data\part_17.jsonl]: 100.15 MB written.
+2026-04-03 13:06:10,736 [INFO] Progress [data_generated\raw_data\part_17.jsonl]: 194.94 MB written.
+2026-04-03 13:06:13,514 [INFO] Progress [data_generated\raw_data\part_17.jsonl]: 290.43 MB written.
+2026-04-03 13:06:16,136 [INFO] Progress [data_generated\raw_data\part_17.jsonl]: 387.49 MB written.
+2026-04-03 13:06:18,697 [INFO] Progress [data_generated\raw_data\part_17.jsonl]: 484.23 MB written.
+2026-04-03 13:06:21,241 [INFO] Progress [data_generated\raw_data\part_17.jsonl]: 580.49 MB written.
+2026-04-03 13:06:24,960 [INFO] Progress [data_generated\raw_data\part_17.jsonl]: 676.86 MB written.
+2026-04-03 13:06:27,621 [INFO] Progress [data_generated\raw_data\part_17.jsonl]: 775.61 MB written.
+2026-04-03 13:06:31,315 [INFO] Progress [data_generated\raw_data\part_17.jsonl]: 873.07 MB written.
+2026-04-03 13:06:35,163 [INFO] Progress [data_generated\raw_data\part_17.jsonl]: 970.22 MB written.
+2026-04-03 13:06:36,558 [INFO] Done building file data_generated\raw_data\part_17.jsonl. Total records: 52750.
+2026-04-03 13:06:36,559 [INFO] Writing to target file: data_generated\raw_data\part_18.jsonl (Target Size: 1024.00MB)
+2026-04-03 13:06:39,144 [INFO] Progress [data_generated\raw_data\part_18.jsonl]: 97.68 MB written.
+2026-04-03 13:06:41,684 [INFO] Progress [data_generated\raw_data\part_18.jsonl]: 195.19 MB written.
+2026-04-03 13:06:44,217 [INFO] Progress [data_generated\raw_data\part_18.jsonl]: 291.88 MB written.
+2026-04-03 13:06:46,785 [INFO] Progress [data_generated\raw_data\part_18.jsonl]: 389.19 MB written.
+2026-04-03 13:06:49,403 [INFO] Progress [data_generated\raw_data\part_18.jsonl]: 486.74 MB written.
+2026-04-03 13:06:51,909 [INFO] Progress [data_generated\raw_data\part_18.jsonl]: 581.73 MB written.
+2026-04-03 13:06:55,166 [INFO] Progress [data_generated\raw_data\part_18.jsonl]: 678.14 MB written.
+2026-04-03 13:06:58,057 [INFO] Progress [data_generated\raw_data\part_18.jsonl]: 776.21 MB written.
+2026-04-03 13:07:01,002 [INFO] Progress [data_generated\raw_data\part_18.jsonl]: 874.40 MB written.
+2026-04-03 13:07:03,726 [INFO] Progress [data_generated\raw_data\part_18.jsonl]: 970.24 MB written.
+2026-04-03 13:07:05,448 [INFO] Done building file data_generated\raw_data\part_18.jsonl. Total records: 52749.
+2026-04-03 13:07:05,448 [INFO] Writing to target file: data_generated\raw_data\part_19.jsonl (Target Size: 1024.00MB)
+2026-04-03 13:07:09,627 [INFO] Progress [data_generated\raw_data\part_19.jsonl]: 93.52 MB written.
+2026-04-03 13:07:12,209 [INFO] Progress [data_generated\raw_data\part_19.jsonl]: 189.83 MB written.
+2026-04-03 13:07:16,436 [INFO] Progress [data_generated\raw_data\part_19.jsonl]: 285.08 MB written.
+2026-04-03 13:07:18,967 [INFO] Progress [data_generated\raw_data\part_19.jsonl]: 380.90 MB written.
+2026-04-03 13:07:21,591 [INFO] Progress [data_generated\raw_data\part_19.jsonl]: 477.33 MB written.
+2026-04-03 13:07:24,213 [INFO] Progress [data_generated\raw_data\part_19.jsonl]: 573.82 MB written.
+2026-04-03 13:07:26,839 [INFO] Progress [data_generated\raw_data\part_19.jsonl]: 671.42 MB written.
+2026-04-03 13:07:29,648 [INFO] Progress [data_generated\raw_data\part_19.jsonl]: 768.02 MB written.
+2026-04-03 13:07:32,190 [INFO] Progress [data_generated\raw_data\part_19.jsonl]: 863.52 MB written.
+2026-04-03 13:07:34,796 [INFO] Progress [data_generated\raw_data\part_19.jsonl]: 962.73 MB written.
+2026-04-03 13:07:37,635 [INFO] Done building file data_generated\raw_data\part_19.jsonl. Total records: 53218.
+2026-04-03 13:07:37,637 [INFO] Initializing Validation Phase...
+2026-04-03 13:11:10,497 [INFO] Validation completed. Results saved to validation_report.json.
+2026-04-03 13:11:10,497 [INFO] {
+    "Total Records Analyzed": 1056448,
+    "Null Sparsity": "54.24%",
+    "UUID Validity": "16491386/16491386",
+    "JSON-in-string Validity": "3693780/3693780",
+    "Distinct Schemas Count": 50
+}

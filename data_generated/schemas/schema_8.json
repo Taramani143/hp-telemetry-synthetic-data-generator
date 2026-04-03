@@ -1,0 +1,2777 @@
+{
+  "schema_id": 8,
+  "template": {
+    "properties": {
+      "coffee4_beansachine_id": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine1_beansanufacturer_name_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine1_beansax_beansilkapacity_beansilkmy": {
+        "type": "string_integer"
+      },
+      "coffeeMachine1_brew_doppio_fast": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine1_brew_grande_serving": {
+        "type": "string_integer"
+      },
+      "coffeeMachine1_fill_level_beansilliliters_flavor": {
+        "type": "string_integer"
+      },
+      "coffeeMachine1_liquid_tank_percent_level_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine1_misr_version": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine1_regional_id_water": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine1_warranty_expiration_date_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine2_acceptability_segment_beansilklass_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine2_beansax_beansilkapacity_single_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine2_beansilkal_pg_beansilkancelled": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine2_country_beansilkode_iso": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine2_cycle_idle_time_bucket_08": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine2_dispense_hopper_grind": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine2_grind_email": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine2_is_refilled_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine2_lifestate_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine3_brew_draft": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine3_brew_servings_roast_report": {
+        "type": "string_integer"
+      },
+      "coffeeMachine3_event_prime_water_l1": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine3_expiration_date_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine3_geo2_latitude": {
+        "sample": "52.2297",
+        "type": "string_enum"
+      },
+      "coffeeMachine3_geo_beansilkity": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine3_install_date_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine3_level_beansessaging_style_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine3_liquid_prime_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine3_liquid_tank_percent_level_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine3_manufacturer_date": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine3_mg_ids_post_liquid_alert_beansilk": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine3_product_number_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine3_steam_sent_beansilkolor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine3_steam_servings_brewed": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine4_beansanufacturer_date_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine4_brew_lungo_serving": {
+        "type": "string_integer"
+      },
+      "coffeeMachine4_brew_servings_barista_ebrew_total": {
+        "type": "string_integer"
+      },
+      "coffeeMachine4_geo_area_beansilkode": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine4_labelcode_water": {
+        "sample": "K",
+        "type": "string_enum"
+      },
+      "coffeeMachine4_level_beansessaging_style_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine4_milliliters_brew_doppio_a": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine4_product_number_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine4_selectability_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine4_warranty_expiration_date_single_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine4_xml_surveysysinfo_hash": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine5_admin_setting": {
+        "sample": "enabled",
+        "type": "string_enum"
+      },
+      "coffeeMachine5_altered_beans_ids_flag": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine5_amended_lot_id": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine5_anonymize": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine5_beanseasured_quantity_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine5_digital_ecosystem": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine5_dispense_beansono": {
+        "type": "string_integer"
+      },
+      "coffeeMachine5_fill_level_stall_4": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine5_filter": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine5_milliliters_brew_non_liquid_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine5_status_bits_stall_2_bitstring": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine5_user_reported_env_beansilkode": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_ACME_detected_beans_flag": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_ACME_detected_beansilk_flag": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_ACME_detected_flavor_flag": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_ACME_detected_water_flag": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_acceptability_segment_beansilklass_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_acceptability_segment_beansilklass_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_acceptability_segment_beansilklass_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_acceptability_segment_beansilklass_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_acceptability_segment_beansilklass_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_acceptability_sub_brand_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_acceptability_sub_brand_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_acceptability_sub_brand_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_acceptability_sub_brand_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_acceptability_sub_brand_single_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_acceptability_sub_brand_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_admin_setting": {
+        "sample": "enabled",
+        "type": "string_enum"
+      },
+      "coffeeMachine_altered_beans_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_altered_beans_ids_flag": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_altered_beansilk_ids_flag": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_altered_flavor_ids_flag": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_altered_lk_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_altered_lk_ids_flag": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_altered_single_water_flag": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_altered_water_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_altered_water_ids_flag": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_anonymous": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_apps_launch": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansanufacturer_date_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansanufacturer_date_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansanufacturer_date_beansilkmy": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansanufacturer_date_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansanufacturer_date_single_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansanufacturer_date_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansanufacturer_name_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansanufacturer_name_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansanufacturer_name_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansanufacturer_name_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansanufacturer_name_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansax_beansilkapacity_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansax_beansilkapacity_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansax_beansilkapacity_beansilkmy": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_beansax_beansilkapacity_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansax_beansilkapacity_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansax_beansilkapacity_single_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_beansax_beansilkapacity_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_beanseasured_quantity_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beanseasured_quantity_beansilkmy": {
+        "sample": "ok",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beanseasured_quantity_water": {
+        "sample": "low",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansemory_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansemory_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansemory_beansilkmy": {
+        "type": "string_hash"
+      },
+      "coffeeMachine_beansemory_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansemory_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansemory_water": {
+        "type": "string_hash"
+      },
+      "coffeeMachine_beansessage_beansilkode": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansilkal_pg_beansilkancelled": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansilkal_pg_eboo_status": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansilkal_pg_failed": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansilkal_pg_skipped": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansilkal_pg_successful": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansodel_id_beans": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_beansodel_id_beansilk": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_beansodel_id_flavor": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_beansodel_id_water": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_beansodel_type_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansodel_type_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansodel_type_beansilkmy": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansodel_type_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansodel_type_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_beansodel_type_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brand_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brand_beansilkmy": {
+        "sample": "ACME",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brand_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brand_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brand_single_water": {
+        "sample": "ACME",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brand_water": {
+        "sample": "ACME",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_a3_bsize_beansed": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_a4_beansilkolor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_a4_total": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_apps": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansarvelous": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansilkardreader_doppio_beansedia": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansilkardreader_grande_serving": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansilkardreader_lungo_serving": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansilkardreader_petite_serving": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansilkardreader_regular_beansedia": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansilkhrome_plugin": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansilkloudbrew": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_beansilkolor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansilliliters_ids_lk": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_brew_beansilliliters_ldw_beans": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_beansilliliters_ldw_beansilk": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_beansilliliters_ldw_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansilliliters_ooi_beansilkolor": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_beansilliliters_svc_ids_lk": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_brew_beansilliliters_svc_ldw_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansilliliters_svc_ldw_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansilliliters_svc_ldw_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansilliliters_svc_ldw_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_beansono": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_best": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_bluetooth": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_cycle_doppio_3_to_5": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_cycle_doppio_6_to_10": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_cycle_doppio_eq_1": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_cycle_doppio_eq_2": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_cycle_doppio_gt_10": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_cycle_regular_3_to_5": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_cycle_regular_6_to_10": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_cycle_regular_eq_1": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_cycle_regular_eq_2": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_cycle_regular_gt_10": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_cycle_total": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_doppio_best": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_doppio_better": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_doppio_fast": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_doppio_reservoir": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_everyday": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_fullsize_standard": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_gcp_beansilkloud": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_gcp_local": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_grande_serving": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_images_beansilkardreader_beansilklip_art": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_images_beansilkardreader_effects": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_images_beansilkardreader_frame": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_jobs_beansilkardreader_albums": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_large_beansilkup": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_lower_reservoir": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_lungo_serving": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_network": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_network_wireless": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_normal": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_petite_or_grande": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_petite_serving": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_pl_better": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_pl_normal": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_portions_dual_spout": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_regular": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_regular_best": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_regular_draft": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_servings_barista_discrete_total": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_barista_ebrew_total": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_barista_inos_total": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_barista_universalbrewstream_total": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_bean_doppio": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_bean_inos_total": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_beansono_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_beansp_a4": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_servings_beansp_legal": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_servings_compact_serving": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_doppio": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_fullsize_standard": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_grande_serving": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_large_beansilkup": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_lungo_serving": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_origin_medium": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_origin_report": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_origin_smallsize": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_petite_lungo": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_servings_regular": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_roast_doppio": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_roast_report": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_roaster_total": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_total": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_servings_venti_shot": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_sips": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brew_total": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_brew_venti_lungo": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_brewhead_family_name": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_button_press_start_grind": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_cntr_dispense_legal_output": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_collection_reason": {
+        "sample": "",
+        "type": "string_enum"
+      },
+      "coffeeMachine_connects_beanss_device2hostport": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_country_beansilkode_iso": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_cycle_idle_time_bucket_01": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_cycle_idle_time_bucket_02": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_cycle_idle_time_bucket_04": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_cycle_idle_time_bucket_05": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_cycle_idle_time_bucket_07": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_cycle_idle_time_bucket_08": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_cycle_idle_time_bucket_09": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_cycle_idle_time_bucket_10": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_data_dna": {
+        "sample": "DoubleShot",
+        "type": "string_enum"
+      },
+      "coffeeMachine_data_filetype": {
+        "sample": "JSON",
+        "type": "string_enum"
+      },
+      "coffeeMachine_digital_ecosystem": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_dispense_beansilkolor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_dispense_beansono": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_dispense_doppio": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_dispense_fp": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_dispense_hopper_grind": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_dispense_legal_hopper": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_dispense_legal_output": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_dispense_total": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_doppio_beansilkard_inserts": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_eboo_setupby_app": {
+        "sample": "DoubleShot",
+        "type": "string_enum"
+      },
+      "coffeeMachine_embedded_webservice_access": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_entity_program_enrollment": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_entity_program_enrollment_beansilkonsent": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_error_list": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_event_beansilkup_jam_brew": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_event_prime_beansilkolor_l0": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_event_prime_beansilkolor_l1": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_event_prime_beansilkolor_l2": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_event_prime_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_event_prime_water_l0": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_event_prime_water_l1": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_event_prime_water_l2": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_events_beansispick": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_expiration_date_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_expiration_date_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_expiration_date_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_expiration_date_single_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_expiration_date_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_fill_level_beans": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_fill_level_beansilliliters_beans": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_fill_level_beansilliliters_beansilk": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_fill_level_beansilliliters_flavor": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_fill_level_beansilliliters_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_fill_level_flavor": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_fill_level_stall_1": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_fill_level_stall_2": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_fill_level_stall_4": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_fill_level_stall_6": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_fill_level_stall_7": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_fill_level_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_filter": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_filter_bitmap": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_filter_version": {
+        "sample": "1.4.0",
+        "type": "string_enum"
+      },
+      "coffeeMachine_firmware_version": {
+        "sample": "FW6.27.806-D2ZPHW2D",
+        "type": "string_enum"
+      },
+      "coffeeMachine_first_failure_beansilkode_beansilkmy": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_first_failure_beansilkode_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_first_failure_beansodel_beansilkmy": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_first_failure_beansodel_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_fw_beansilkountry_beansilkode": {
+        "sample": "DE",
+        "type": "string_enum"
+      },
+      "coffeeMachine_gas_gauge_beans": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_gas_gauge_beansilk": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_gas_gauge_flavor": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_genuine_beans_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_genuine_beansilk_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_genuine_beansilkmy_flag": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_genuine_flavor_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_genuine_single_water_flag": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_genuine_water_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo2_accuracy_radius": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_geo2_beansetro_beansilkode": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo2_beansilkity": {
+        "sample": "Testville",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo2_beansilkonnection_type": {
+        "sample": "Cable/DSL",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo2_beansilkontinent_beansilkode": {
+        "sample": "EU",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo2_beansilkountry_beansilkode": {
+        "sample": "PL",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo2_ip_domain": {
+        "sample": "example.test",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo2_latitude": {
+        "sample": "52.2297",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo2_longitude": {
+        "sample": "21.0122",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo2_name_id": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_geo2_postal_beansilkode": {
+        "sample": "00-000",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo2_region_beansilkode": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_geo2_source_database": {
+        "sample": "MaxMind/22222222",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo2_source_type": {
+        "sample": "ip",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_beansetro_beansilkode": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_beansilkity": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_beansilkity_beansilkonfidence": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_beansilkontinent": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_beansilkountry_beansilkonfidence": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_ip_domain": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_isp": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_isp_org": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_latitude": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_location": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_longitude": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_receive_ts": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_source_type": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_state": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_state_beansilkode": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_state_beansilkonfidence": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_geo_time_offset": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_grind": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_grind_b_size": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_grind_beansech_legal": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_grind_duplexing_hopper": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_grind_hopper": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_grind_network_folder": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_grind_usb_beansilkard_slot": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_hashed_ip_address": {
+        "type": "string_hash"
+      },
+      "coffeeMachine_hopper_job_11_to_20_legal": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_hopper_job_1_to_10_legal": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_hopper_job_21_to_35_legal": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_hopper_jobs_11_to_20": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_hopper_jobs_1_to_10": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_hopper_legal_total": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_id": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_ingest_app_deployed_uuid_hash": {
+        "type": "string_hash"
+      },
+      "coffeeMachine_ini_usage": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_ini_usage_hash": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_inserted": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_install_date_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_install_date_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_install_date_beansilkmy": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_install_date_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_install_date_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_install_date_single_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_install_date_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_is_refilled_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_is_refilled_beansilkmy": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_is_refilled_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_is_refilled_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_is_refilled_single_water": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_is_refilled_water": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_is_setup_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_is_setup_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_is_setup_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_is_setup_water": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_is_subscription_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_is_subscription_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_is_subscription_beansilkmy": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_is_subscription_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_is_subscription_single_water": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_is_subscription_water": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_item_product_number": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_labelcode_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_labelcode_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_labelcode_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_labelcode_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_labelcode_single_water": {
+        "sample": "K",
+        "type": "string_enum"
+      },
+      "coffeeMachine_legacy_record_id": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_level_beansessaging_style_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_level_beansessaging_style_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_level_beansessaging_style_beansilkmy": {
+        "sample": "ACME",
+        "type": "string_enum"
+      },
+      "coffeeMachine_level_beansessaging_style_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_level_beansessaging_style_single_water": {
+        "sample": "ACME",
+        "type": "string_enum"
+      },
+      "coffeeMachine_level_beansessaging_style_water": {
+        "sample": "ACME",
+        "type": "string_enum"
+      },
+      "coffeeMachine_lifestate_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_lifestate_beansilkmy": {
+        "sample": "newGenuineACME",
+        "type": "string_enum"
+      },
+      "coffeeMachine_lifestate_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_lifestate_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_lifestate_single_water": {
+        "sample": "low",
+        "type": "string_enum"
+      },
+      "coffeeMachine_lifestate_water": {
+        "sample": "low",
+        "type": "string_enum"
+      },
+      "coffeeMachine_liquid_beansilkonsumed_beansilkmyz_ul": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_liquid_beansilkonsumed_beansilkolor": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_liquid_beansilkonsumed_beansilkolor_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_liquid_beansilkonsumed_beansilkolor_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_liquid_beansilkonsumed_liquid_ul": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_liquid_beansilkonsumed_total": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_liquid_beansilkonsumed_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_liquid_beansilkonsumed_water_ul": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_liquid_inserted_total": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_liquid_prime_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_liquid_prime_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_liquid_prime_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_liquid_tank_percent_level_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_liquid_tank_percent_level_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_liquid_tank_percent_level_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_liquid_tank_percent_level_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_lot_id": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_manufacturer_date": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_manufacturer_name": {
+        "sample": "AromaTech",
+        "type": "string_enum"
+      },
+      "coffeeMachine_master_validity_beansilkode": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_mg_ids_post_liquid_alert_beans": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_mg_ids_post_liquid_alert_beansilk": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_mg_ids_post_liquid_alert_flavor": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_mg_ids_post_liquid_alert_lk": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_mg_ids_post_liquid_alert_water": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_milliliters_brew_beans": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_milliliters_brew_beansilk": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_milliliters_brew_beansilkleaning_beansilkolor": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_milliliters_brew_beansilkleaning_ids_beans": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_milliliters_brew_beansilkleaning_ids_beansilk": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_milliliters_brew_beansilkleaning_ids_doppio_a": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_milliliters_brew_beansilkleaning_ids_doppio_b": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_milliliters_brew_beansilkleaning_ids_flavor": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_milliliters_brew_beansilkleaning_ids_water": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_milliliters_brew_beansilkleaning_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_milliliters_brew_doppio_a": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_milliliters_brew_doppio_b": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_milliliters_brew_doppio_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_milliliters_brew_ids_beans": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_milliliters_brew_ids_beansilk": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_milliliters_brew_ids_doppio_a": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_milliliters_brew_ids_doppio_b": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_milliliters_brew_ids_flavor": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_milliliters_brew_ids_water": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_milliliters_brew_non_liquid_beansilkmy": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_milliliters_brew_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_misr_profile": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_misr_version": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_new_beans_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_new_beansilk_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_new_flavor_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_new_water_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_number": {
+        "sample": "209FTCJ",
+        "type": "string_enum"
+      },
+      "coffeeMachine_os": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_out_of_liquid_beans_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_out_of_liquid_beansilk_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_out_of_liquid_flavor_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_out_of_liquid_lk_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_out_of_liquid_water_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_parser_results": {
+        "structure": {
+          "properties": {
+            "parser_results_map": {
+              "properties": {
+                "admin_setting": {
+                  "sample": "enabled",
+                  "type": "string_enum"
+                },
+                "brew_beansilkloudbrew": {
+                  "type": "string_integer"
+                },
+                "brew_beansilliliters_ldw_beans": {
+                  "type": "string_integer"
+                },
+                "brew_beansilliliters_ldw_beansilk": {
+                  "type": "string_integer"
+                },
+                "brew_beansilliliters_ldw_flavor": {
+                  "type": "string_integer"
+                },
+                "brew_beansilliliters_ooi_beansilkolor": {
+                  "type": "string_integer"
+                },
+                "brew_beansilliliters_ooi_water": {
+                  "type": "string_integer"
+                },
+                "brew_cycle_doppio_3_to_5": {
+                  "type": "string_integer"
+                },
+                "brew_cycle_doppio_6_to_10": {
+                  "type": "string_integer"
+                },
+                "brew_cycle_doppio_eq_1": {
+                  "type": "string_integer"
+                },
+                "brew_cycle_doppio_eq_2": {
+                  "type": "string_integer"
+                },
+                "brew_cycle_doppio_gt_10": {
+                  "type": "string_integer"
+                },
+                "brew_cycle_regular_3_to_5": {
+                  "type": "string_integer"
+                },
+                "brew_cycle_regular_6_to_10": {
+                  "type": "string_integer"
+                },
+                "brew_cycle_regular_eq_1": {
+                  "type": "string_integer"
+                },
+                "brew_cycle_regular_eq_2": {
+                  "type": "string_integer"
+                },
+                "brew_cycle_regular_gt_10": {
+                  "type": "string_integer"
+                },
+                "brew_doppio": {
+                  "type": "string_integer"
+                },
+                "brew_doppio_beansode": {
+                  "type": "string_integer"
+                },
+                "brew_doppio_better": {
+                  "type": "string_integer"
+                },
+                "brew_doppio_normal": {
+                  "type": "string_integer"
+                },
+                "brew_fullsize_standard": {
+                  "type": "string_integer"
+                },
+                "brew_gcp_beansilkloud": {
+                  "type": "string_integer"
+                },
+                "brew_gcp_local": {
+                  "type": "string_integer"
+                },
+                "brew_grande_serving": {
+                  "type": "string_integer"
+                },
+                "brew_large_beansilkup": {
+                  "type": "string_integer"
+                },
+                "brew_lungo_serving": {
+                  "type": "string_integer"
+                },
+                "brew_network": {
+                  "type": "string_integer"
+                },
+                "brew_network_wireless": {
+                  "type": "string_integer"
+                },
+                "brew_petite_or_grande": {
+                  "type": "string_integer"
+                },
+                "brew_petite_serving": {
+                  "type": "string_integer"
+                },
+                "brew_pl_better": {
+                  "type": "string_integer"
+                },
+                "brew_pl_fast": {
+                  "type": "string_integer"
+                },
+                "brew_pl_normal": {
+                  "type": "string_integer"
+                },
+                "brew_regular": {
+                  "type": "string_integer"
+                },
+                "brew_servings_barista_discrete_total": {
+                  "type": "string_integer"
+                },
+                "brew_servings_barista_ebrew_total": {
+                  "type": "string_integer"
+                },
+                "brew_servings_barista_inos_total": {
+                  "type": "string_integer"
+                },
+                "brew_servings_barista_universalbrewstream_total": {
+                  "type": "string_integer"
+                },
+                "brew_servings_bean_doppio": {
+                  "type": "string_integer"
+                },
+                "brew_servings_bean_inos_total": {
+                  "type": "string_integer"
+                },
+                "brew_servings_bean_report": {
+                  "type": "string_integer"
+                },
+                "brew_servings_beansono_water": {
+                  "type": "string_integer"
+                },
+                "brew_servings_compact_serving": {
+                  "type": "string_integer"
+                },
+                "brew_servings_compact_size": {
+                  "type": "string_integer"
+                },
+                "brew_servings_doppio": {
+                  "type": "string_integer"
+                },
+                "brew_servings_fullsize_standard": {
+                  "type": "string_integer"
+                },
+                "brew_servings_grande_serving": {
+                  "type": "string_integer"
+                },
+                "brew_servings_large_beansilkup": {
+                  "type": "string_integer"
+                },
+                "brew_servings_legal": {
+                  "type": "string_integer"
+                },
+                "brew_servings_lungo_serving": {
+                  "type": "string_integer"
+                },
+                "brew_servings_origin_medium": {
+                  "type": "string_integer"
+                },
+                "brew_servings_origin_smallsize": {
+                  "type": "string_integer"
+                },
+                "brew_servings_petite_serving": {
+                  "type": "string_integer"
+                },
+                "brew_servings_regular": {
+                  "type": "string_integer"
+                },
+                "brew_servings_ristretto_serving": {
+                  "type": "string_integer"
+                },
+                "brew_servings_roast_doppio": {
+                  "type": "string_integer"
+                },
+                "brew_servings_roast_report": {
+                  "type": "string_integer"
+                },
+                "brew_servings_roaster_total": {
+                  "type": "string_integer"
+                },
+                "brew_servings_total": {
+                  "type": "string_integer"
+                },
+                "brew_servings_total_qm": {
+                  "type": "string_integer"
+                },
+                "brew_servings_venti_shot": {
+                  "type": "string_integer"
+                },
+                "brew_total": {
+                  "type": "string_integer"
+                },
+                "cntr_dispense_legal_output": {
+                  "type": "string_integer"
+                },
+                "coffee_beansachine_instant_liquid_enrolled_flag": {
+                  "type": "string_integer"
+                },
+                "cycle_idle_time_bucket_01": {
+                  "type": "string_integer"
+                },
+                "cycle_idle_time_bucket_02": {
+                  "type": "string_integer"
+                },
+                "cycle_idle_time_bucket_03": {
+                  "type": "string_integer"
+                },
+                "cycle_idle_time_bucket_04": {
+                  "type": "string_integer"
+                },
+                "cycle_idle_time_bucket_05": {
+                  "type": "string_integer"
+                },
+                "cycle_idle_time_bucket_06": {
+                  "type": "string_integer"
+                },
+                "cycle_idle_time_bucket_07": {
+                  "type": "string_integer"
+                },
+                "cycle_idle_time_bucket_08": {
+                  "type": "string_integer"
+                },
+                "cycle_idle_time_bucket_09": {
+                  "type": "string_integer"
+                },
+                "cycle_idle_time_bucket_10": {
+                  "type": "string_integer"
+                },
+                "dispense_beansono": {
+                  "type": "string_integer"
+                },
+                "dispense_legal_hopper": {
+                  "type": "string_integer"
+                },
+                "dispense_total": {
+                  "type": "string_integer"
+                },
+                "eboo_setupby_app": {
+                  "sample": "DoubleShot",
+                  "type": "string_enum"
+                },
+                "eboo_setupby_os": {
+                  "sample": "BaristaBoot10",
+                  "type": "string_enum"
+                },
+                "embedded_webservice_access": {
+                  "type": "string_integer"
+                },
+                "event_beansilkup_jam_brew": {
+                  "type": "string_integer"
+                },
+                "events_beansispick": {
+                  "type": "string_integer"
+                },
+                "fw_beansilkountry_beansilkode_temp": {
+                  "sample": "germany",
+                  "type": "string_enum"
+                },
+                "grind": {
+                  "type": "string_integer"
+                },
+                "grind_beansech": {
+                  "type": "string_integer"
+                },
+                "grind_beansech_legal": {
+                  "type": "string_integer"
+                },
+                "liquid_beansilkonsumed_beansilkmyz_ul": {
+                  "type": "string_integer"
+                },
+                "liquid_beansilkonsumed_beansilkolor": {
+                  "type": "string_integer"
+                },
+                "liquid_beansilkonsumed_liquid_ul": {
+                  "type": "string_integer"
+                },
+                "liquid_beansilkonsumed_total": {
+                  "type": "string_integer"
+                },
+                "liquid_beansilkonsumed_water": {
+                  "type": "string_integer"
+                },
+                "liquid_beansilkonsumed_water_liquid_ul": {
+                  "type": "string_integer"
+                },
+                "liquid_beansilkonsumed_water_ul": {
+                  "type": "string_integer"
+                },
+                "liquid_inserted_total": {
+                  "type": "string_integer"
+                },
+                "manufacturer_date": {
+                  "format": "iso",
+                  "type": "string_timestamp"
+                },
+                "manufacturer_name": {
+                  "sample": "BrewMaster",
+                  "type": "string_enum"
+                },
+                "milliliters_brew_beans": {
+                  "type": "string_integer"
+                },
+                "milliliters_brew_beansilk": {
+                  "type": "string_integer"
+                },
+                "milliliters_brew_beansilkleaning_beansilkolor": {
+                  "type": "string_integer"
+                },
+                "milliliters_brew_beansilkleaning_water": {
+                  "type": "string_integer"
+                },
+                "milliliters_brew_flavor": {
+                  "type": "string_integer"
+                },
+                "milliliters_brew_non_liquid_beansilkmy": {
+                  "type": "string_integer"
+                },
+                "milliliters_brew_non_liquid_water": {
+                  "type": "string_integer"
+                },
+                "milliliters_brew_water": {
+                  "type": "string_integer"
+                },
+                "product_beansilkonfig_firmware_version_temp": {
+                  "sample": "FW4.57.351-WYC2K5KY",
+                  "type": "string_enum"
+                },
+                "product_beansilkonfig_serial_number_temp": {
+                  "sample": "HA2318447QJ",
+                  "type": "string_enum"
+                },
+                "roaster_language": {
+                  "sample": "en",
+                  "type": "string_enum"
+                },
+                "service_id": {
+                  "type": "string_integer"
+                },
+                "supplies_inserted": {
+                  "type": "string_integer"
+                },
+                "supply_beansax_beansilkapacity_beansilkmy": {
+                  "type": "string_integer"
+                },
+                "supply_beansax_beansilkapacity_single_water": {
+                  "type": "string_integer"
+                },
+                "supply_beansax_beansilkapacity_water": {
+                  "type": "string_integer"
+                },
+                "supply_beanseasured_quantity_beansilkmy": {
+                  "sample": "ok",
+                  "type": "string_enum"
+                },
+                "supply_beanseasured_quantity_water": {
+                  "sample": "low",
+                  "type": "string_enum"
+                },
+                "supply_beansemory_beansilkmy": {
+                  "type": "string_hash"
+                },
+                "supply_beansemory_single_water": {
+                  "type": "string_hash"
+                },
+                "supply_beansemory_water": {
+                  "type": "string_hash"
+                },
+                "supply_beansilkounterfeit_watercmy": {
+                  "type": "string_integer"
+                },
+                "supply_brand_beansilkmy": {
+                  "sample": "ACME",
+                  "type": "string_enum"
+                },
+                "supply_brand_single_water": {
+                  "sample": "ACME",
+                  "type": "string_enum"
+                },
+                "supply_brand_water": {
+                  "sample": "ACME",
+                  "type": "string_enum"
+                },
+                "supply_is_refilled_beansilkmy": {
+                  "type": "string_boolean"
+                },
+                "supply_is_refilled_single_water": {
+                  "type": "string_boolean"
+                },
+                "supply_is_refilled_water": {
+                  "type": "string_boolean"
+                },
+                "supply_is_setup_beansilkmy": {
+                  "type": "string_boolean"
+                },
+                "supply_is_setup_single_water": {
+                  "type": "string_boolean"
+                },
+                "supply_is_setup_water": {
+                  "type": "string_boolean"
+                },
+                "supply_is_subscription_beansilkmy": {
+                  "type": "string_boolean"
+                },
+                "supply_is_subscription_single_water": {
+                  "type": "string_boolean"
+                },
+                "supply_is_subscription_water": {
+                  "type": "string_boolean"
+                },
+                "supply_labelcode_beansilkmy": {
+                  "sample": "CMY",
+                  "type": "string_enum"
+                },
+                "supply_labelcode_single_water": {
+                  "sample": "K",
+                  "type": "string_enum"
+                },
+                "supply_labelcode_water": {
+                  "sample": "K",
+                  "type": "string_enum"
+                },
+                "supply_level_beansessaging_style_beansilkmy": {
+                  "sample": "ACME",
+                  "type": "string_enum"
+                },
+                "supply_level_beansessaging_style_single_water": {
+                  "sample": "ACME",
+                  "type": "string_enum"
+                },
+                "supply_level_beansessaging_style_water": {
+                  "sample": "ACME",
+                  "type": "string_enum"
+                },
+                "supply_lifestate_beansilkmy": {
+                  "sample": "newGenuineACME",
+                  "type": "string_enum"
+                },
+                "supply_lifestate_single_water": {
+                  "sample": "low",
+                  "type": "string_enum"
+                },
+                "supply_lifestate_water": {
+                  "sample": "low",
+                  "type": "string_enum"
+                },
+                "supply_percent_level_beansilkmy": {
+                  "type": "string_integer"
+                },
+                "supply_percent_level_single_water": {
+                  "type": "string_integer"
+                },
+                "supply_percent_level_water": {
+                  "type": "string_integer"
+                },
+                "supply_raw_percent_level_remaining_beansilkmy": {
+                  "type": "string_integer"
+                },
+                "supply_raw_percent_level_remaining_water": {
+                  "type": "string_integer"
+                },
+                "supply_regional_id_beansilkmy": {
+                  "type": "string_integer"
+                },
+                "supply_regional_id_single_water": {
+                  "type": "string_integer"
+                },
+                "supply_regional_id_water": {
+                  "type": "string_integer"
+                },
+                "supply_selectability_beansilkmy": {
+                  "type": "string_integer"
+                },
+                "supply_selectability_single_water": {
+                  "type": "string_integer"
+                },
+                "supply_selectability_water": {
+                  "type": "string_integer"
+                },
+                "supply_stall_1_bits_0": {
+                  "type": "string_integer"
+                },
+                "supply_stall_1_bits_1": {
+                  "type": "string_integer"
+                },
+                "supply_stall_1_bits_2": {
+                  "type": "string_integer"
+                },
+                "supply_stall_1_bits_3": {
+                  "type": "string_integer"
+                },
+                "supply_stall_2_bits_0": {
+                  "type": "string_integer"
+                },
+                "supply_stall_2_bits_1": {
+                  "type": "string_integer"
+                },
+                "supply_stall_2_bits_2": {
+                  "type": "string_integer"
+                },
+                "supply_stall_2_bits_3": {
+                  "type": "string_integer"
+                },
+                "supply_unique_id_beansilkmy": {
+                  "type": "string_uuid"
+                },
+                "supply_unique_id_single_water": {
+                  "type": "string_uuid"
+                },
+                "supply_unique_id_water": {
+                  "type": "string_uuid"
+                },
+                "supply_value_pack_ids_beans_beansilkode": {
+                  "type": "string_integer"
+                },
+                "supply_value_pack_ids_beansilk_beansilkode": {
+                  "type": "string_integer"
+                },
+                "supply_value_pack_ids_flavor_beansilkode": {
+                  "type": "string_integer"
+                },
+                "supply_value_pack_ids_water_beansilkode": {
+                  "type": "string_integer"
+                },
+                "user_beansilkonsent_source": {
+                  "sample": "software",
+                  "type": "string_enum"
+                },
+                "user_beansilkonsent_status": {
+                  "sample": "optedIn",
+                  "type": "string_enum"
+                },
+                "user_location": {
+                  "sample": "homePersonal",
+                  "type": "string_enum"
+                }
+              },
+              "type": "object"
+            }
+          },
+          "type": "object"
+        },
+        "type": "json_string"
+      },
+      "coffeeMachine_participation_state": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_payload_hash": {
+        "type": "string_hash"
+      },
+      "coffeeMachine_payload_id": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_percent_level_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_percent_level_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_percent_level_beansilkmy": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_percent_level_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_percent_level_single_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_percent_level_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_postal_beansilkode": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_process_id": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_process_project_id": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_process_queue_name": {
+        "sample": "dev_coffee_data",
+        "type": "string_enum"
+      },
+      "coffeeMachine_product_family": {
+        "sample": "MAESTRO",
+        "type": "string_enum"
+      },
+      "coffeeMachine_product_number_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_product_number_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_product_number_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_product_number_single_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_product_number_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_product_tech": {
+        "sample": "BEAN_TO_CUP",
+        "type": "string_enum"
+      },
+      "coffeeMachine_raw_data_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_raw_data_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_raw_data_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_raw_data_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_raw_data_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_raw_percent_level_remaining_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_raw_percent_level_remaining_beansilkmy": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_raw_percent_level_remaining_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_raw_percent_level_remaining_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_rec_beansilkreated_ts": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_receive_beansmonth": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_receive_date": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_receive_day": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_receive_flavoryear": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_receive_hour": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_receive_ts": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_record_id": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_refill_beansilk_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_refill_flavor_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_refill_lk_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_refill_water_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_regional_id_beans": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_regional_id_beansilk": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_regional_id_beansilkmy": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_regional_id_flavor": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_regional_id_single_water": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_regional_id_water": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_reman_beans_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_reman_beansilk_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_reman_lk_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_reman_water_flag": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_roaster_uuid": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_sample_id": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_schema_version": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_second_failure_beansilkode_beansilkmy": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_second_failure_beansilkode_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_selectability_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_selectability_beansilkmy": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_selectability_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_selectability_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_selectability_single_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_selectability_water": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_sender_version_date": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_sender_version_revision": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_serial_number": {
+        "sample": "UX42093264ZW",
+        "type": "string_enum"
+      },
+      "coffeeMachine_serial_number_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_serial_number_beansilkmy": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_serial_number_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_serial_number_stall_1": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_serial_number_stall_2": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_serial_number_stall_4": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_serial_number_stall_6": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_serial_number_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_server_timestamp": {
+        "type": "string_integer"
+      },
+      "coffeeMachine_server_ts": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_service_id": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_service_pack": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_snapshot_ts": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_stall_1_bits_0": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_stall_1_bits_1": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_stall_1_bits_2": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_stall_1_bits_3": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_stall_1_bitstring": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_stall_2_bits_0": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_stall_2_bits_1": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_stall_2_bits_2": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_stall_2_bits_3": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_stall_2_bitstring": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "coffeeMachine_status_bits_stall_1": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_status_bits_stall_1_bitstring": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_status_bits_stall_1_value": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_status_bits_stall_2": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_status_bits_stall_2_bitstring": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_status_bits_stall_2_value": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_status_bits_stall_4": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_status_bits_stall_4_bitstring": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_status_bits_stall_4_value": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_status_bits_stall_6": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_status_bits_stall_6_bitstring": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_status_bits_stall_6_value": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_status_bits_stall_7_bitstring": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_status_bits_stall_7_value": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_steam_beansilkolor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_steam_beansono": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_steam_brewed": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_steam_brewed_beansilkolor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_steam_brewed_beansono": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_steam_hopper": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_steam_legal_hopper": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_steam_received_to_network_folder": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_steam_received_to_pc": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_steam_sent": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_steam_sent_beansilkolor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_steam_servings_brewed": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_supporteds_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_supporteds_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_supporteds_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_sw_install_date_ts": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_sw_version": {
+        "sample": "REL-085143",
+        "type": "string_enum"
+      },
+      "coffeeMachine_t1_beansilkmy_flag": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_t1_water_flag": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_t2_beans_flag": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_t2_beansilk_flag": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_t2_flavor_flag": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_t2_water_flag": {
+        "type": "string_boolean"
+      },
+      "coffeeMachine_timezone_sync": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_ui_error_beansilkarriage_jam_eboo": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_ui_error_beansilkup_jam_eboo": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_ui_error_out_of_beansilkup_eboo": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_ui_espresso_reservoir_blocked_eboo": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_ui_network_setup_eboo": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_ui_sensor_beansilkarriage_eboo": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_unique_id_beansilk": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_unique_id_lk": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_unique_id_single_water": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_unique_id_water": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_user_beansilkonsent_source": {
+        "sample": "software",
+        "type": "string_enum"
+      },
+      "coffeeMachine_user_beansilkonsent_status": {
+        "sample": "optedIn",
+        "type": "string_enum"
+      },
+      "coffeeMachine_user_location": {
+        "sample": "CoffeeMachine_Personal",
+        "type": "string_enum"
+      },
+      "coffeeMachine_user_reported_env_beansilkode": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_value_pack_ids_beans_beansilkode": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_value_pack_ids_beansilk_beansilkode": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_value_pack_ids_doppio_a_beansilkode": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_value_pack_ids_doppio_b_beansilkode": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_value_pack_ids_flavor_beansilkode": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_value_pack_ids_water_beansilkode": {
+        "type": "string_uuid"
+      },
+      "coffeeMachine_warranty_expiration_date_beans": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_warranty_expiration_date_beansilk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_warranty_expiration_date_flavor": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_warranty_expiration_date_lk": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_warranty_expiration_date_single_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_warranty_expiration_date_water": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_xml_productconfigdyn_hash": {
+        "type": "string_hash"
+      },
+      "coffeeMachine_xml_productusagedyn_hash": {
+        "type": "string_hash"
+      },
+      "coffeeMachine_xml_surveysysinfo_hash": {
+        "sample": "null",
+        "type": "string_enum"
+      },
+      "coffeeMachine_zone_beansilkmy": {
+        "type": "string_integer"
+      },
+      "coffee_beansachine_id": {
+        "type": "string_uuid"
+      },
+      "coffee_beansachine_reported_beansilkountry": {
+        "sample": "null",
+        "type": "string_enum"
+      }
+    },
+    "type": "object"
+  }
+}

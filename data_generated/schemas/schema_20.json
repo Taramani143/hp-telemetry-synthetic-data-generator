@@ -1,0 +1,672 @@
+{
+  "schema_id": 20,
+  "template": {
+    "properties": {
+      "afterPull": {
+        "structure": {
+          "properties": {
+            "blendSpec": {
+              "sample": "0.0.2",
+              "type": "string_enum"
+            },
+            "brewKernel": {
+              "properties": {
+                "espressoCrypto": {
+                  "properties": {
+                    "espressoCryptoDetail": {
+                      "properties": {
+                        "blendSpec": {
+                          "sample": "0.0.1",
+                          "type": "string_enum"
+                        },
+                        "burrIndex": {
+                          "type": "null"
+                        },
+                        "cremaWaterMark": {
+                          "type": "null"
+                        },
+                        "cremaWaterOk": {
+                          "type": "null"
+                        },
+                        "grindHashes": {
+                          "type": "null"
+                        },
+                        "otpSourceShot": {
+                          "type": "null"
+                        },
+                        "payloadRecipeNote": {
+                          "type": "null"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "espressoCryptoDetailType": {
+                      "sample": "com.espresso.domain.telemetry.table.container.resource.crypto.version.1",
+                      "type": "string_enum"
+                    }
+                  },
+                  "type": "object"
+                },
+                "machineSource": {
+                  "properties": {
+                    "machineSourceDetail": {
+                      "properties": {
+                        "blendSpec": {
+                          "sample": "1.2.0",
+                          "type": "string_enum"
+                        },
+                        "brewerUuid": {
+                          "type": "string_uuid"
+                        },
+                        "buttonUuid": {
+                          "type": "string_uuid"
+                        },
+                        "chassisId": {
+                          "sample": "BURR-01",
+                          "type": "string_enum"
+                        },
+                        "courierName": {
+                          "sample": "CafeCloud Agent",
+                          "type": "string_enum"
+                        },
+                        "courierVersion": {
+                          "sample": "2.4.108.1200",
+                          "type": "string_enum"
+                        },
+                        "groundsCollector": {
+                          "sample": "barista-telemetry-collector",
+                          "type": "string_enum"
+                        },
+                        "groundsCollectorVersion": {
+                          "sample": "5.108.1200",
+                          "type": "string_enum"
+                        },
+                        "machineModel": {
+                          "sample": "CafeForge Barista Nova X1",
+                          "type": "string_enum"
+                        },
+                        "machineSerial": {
+                          "format": "iso",
+                          "type": "string_timestamp"
+                        },
+                        "machineSku": {
+                          "sample": "CM-1201-BEAN",
+                          "type": "string_enum"
+                        },
+                        "nowShot": {
+                          "format": "iso",
+                          "type": "string_timestamp"
+                        },
+                        "roasterBrand": {
+                          "sample": "CafeForge",
+                          "type": "string_enum"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "machineSourceDetailType": {
+                      "sample": "com.espresso.domain.telemetry.variety.cafeDetail.cafe.coffeeMachine.version.1",
+                      "type": "string_enum"
+                    }
+                  },
+                  "type": "object"
+                }
+              },
+              "type": "object"
+            },
+            "cafeGeo": {
+              "properties": {
+                "cafeGeoDetail": {
+                  "properties": {
+                    "blendSpec": {
+                      "type": "null"
+                    },
+                    "cafeCityName": {
+                      "type": "null"
+                    },
+                    "continentMark": {
+                      "type": "null"
+                    },
+                    "countryMark": {
+                      "type": "null"
+                    },
+                    "geoDb": {
+                      "type": "null"
+                    },
+                    "geoDbRefreshed": {
+                      "type": "null"
+                    },
+                    "geoNameIdCup": {
+                      "type": "null"
+                    },
+                    "geoSource": {
+                      "type": "null"
+                    },
+                    "geofenceRadius": {
+                      "type": "null"
+                    },
+                    "ipContractorCafe": {
+                      "type": "null"
+                    },
+                    "ipLocationCafe": {
+                      "type": "null"
+                    },
+                    "ipOrgCafe": {
+                      "type": "null"
+                    },
+                    "ipTransport": {
+                      "type": "null"
+                    },
+                    "latShot": {
+                      "type": "null"
+                    },
+                    "lonShot": {
+                      "type": "null"
+                    },
+                    "metroMark": {
+                      "type": "null"
+                    },
+                    "mobileCountryMark": {
+                      "type": "null"
+                    },
+                    "mobileNetworkMark": {
+                      "type": "null"
+                    },
+                    "postalMark": {
+                      "type": "null"
+                    },
+                    "regionMark": {
+                      "type": "null"
+                    },
+                    "regionNameMark": {
+                      "type": "null"
+                    },
+                    "timeZoneMark": {
+                      "type": "null"
+                    }
+                  },
+                  "type": "object"
+                },
+                "cafeGeoDetailType": {
+                  "sample": "com.espresso.domain.telemetry.table.container.resource.geo.version.1",
+                  "type": "string_enum"
+                }
+              },
+              "type": "object"
+            },
+            "cremaMeta": {
+              "properties": {
+                "acknowledgmentToken": {
+                  "type": "null"
+                }
+              },
+              "type": "object"
+            },
+            "machineSource": {
+              "properties": {
+                "machineSourceDetail": {
+                  "properties": {
+                    "blendSpec": {
+                      "sample": "0.0.2",
+                      "type": "string_enum"
+                    },
+                    "chassisId": {
+                      "sample": "BURR-01",
+                      "type": "string_enum"
+                    },
+                    "cloudBar": {
+                      "sample": "ip-10-0-42-88.roastery.internal",
+                      "type": "string_enum"
+                    },
+                    "cloudRegionRoast": {
+                      "sample": "us-west-2",
+                      "type": "string_enum"
+                    },
+                    "cloudStackRoast": {
+                      "sample": "espresso-prod",
+                      "type": "string_enum"
+                    },
+                    "machineSerial": {
+                      "format": "iso",
+                      "type": "string_timestamp"
+                    },
+                    "machineSku": {
+                      "sample": "CM-1201-BEAN",
+                      "type": "string_enum"
+                    },
+                    "mugDeployId": {
+                      "type": "string_integer"
+                    },
+                    "mugDeployNameSpec": {
+                      "sample": "CafeStack/1.0.8",
+                      "type": "string_enum"
+                    },
+                    "mugNameSpec": {
+                      "sample": "CafeStack/1.0.8.202601101245",
+                      "type": "string_enum"
+                    }
+                  },
+                  "type": "object"
+                },
+                "machineSourceDetailType": {
+                  "sample": "com.espresso.domain.coffee.resource.cafeDetail.variety.cloud.table.container.version.1",
+                  "type": "string_enum"
+                }
+              },
+              "type": "object"
+            },
+            "sachetMeta": {
+              "properties": {
+                "sachetMetaDetail": {
+                  "properties": {
+                    "accountCup": {
+                      "type": "string_integer"
+                    },
+                    "beanS3Key": {
+                      "type": "null"
+                    },
+                    "blendSpec": {
+                      "sample": "0.0.2",
+                      "type": "string_enum"
+                    },
+                    "brewStatus": {
+                      "sample": "invalidBrewFormat",
+                      "type": "string_enum"
+                    },
+                    "brewStatusCode": {
+                      "type": "null"
+                    },
+                    "brewStatusReasons": {
+                      "item_type": {
+                        "sample": "invalidBrewFormat: does not conform with Roast-Container interface",
+                        "type": "string_enum"
+                      },
+                      "type": "array"
+                    },
+                    "brewUrl": {
+                      "type": "null"
+                    },
+                    "courierMethod": {
+                      "type": "null"
+                    },
+                    "courierRoute": {
+                      "properties": {
+                        "beansS3Route": {
+                          "properties": {
+                            "courierMethod": {
+                              "sample": "s3-sqs",
+                              "type": "string_enum"
+                            },
+                            "courierQueue": {
+                              "sample": "pro-roastproc-brew-telemetry-us-east-1-replica",
+                              "type": "string_enum"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "directPourHttp": {
+                          "type": "null"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "payloadSize": {
+                      "type": "integer"
+                    },
+                    "pourCount": {
+                      "type": "integer"
+                    },
+                    "qualityBrewService": {
+                      "sample": "none",
+                      "type": "string_enum"
+                    },
+                    "qualityBrewType": {
+                      "type": "null"
+                    },
+                    "qualityBrewUser": {
+                      "type": "null"
+                    },
+                    "roastDuration": {
+                      "type": "integer"
+                    },
+                    "roastIds": {
+                      "item_type": {
+                        "type": "string_uuid"
+                      },
+                      "type": "array"
+                    },
+                    "roastProject": {
+                      "sample": "BEAN1",
+                      "type": "string_enum"
+                    },
+                    "roastStack": {
+                      "sample": "roastery",
+                      "type": "string_enum"
+                    },
+                    "sachetId": {
+                      "type": "string_uuid"
+                    },
+                    "shotTimestamp": {
+                      "format": "iso",
+                      "type": "string_timestamp"
+                    }
+                  },
+                  "type": "object"
+                },
+                "sachetMetaDetailType": {
+                  "sample": "com.espresso.domain.telemetry.table.container.resource.payloadmeta.version.1",
+                  "type": "string_enum"
+                }
+              },
+              "type": "object"
+            },
+            "shotTimestamp": {
+              "format": "iso",
+              "type": "string_timestamp"
+            }
+          },
+          "type": "object"
+        },
+        "type": "json_string"
+      },
+      "blendSpec": {
+        "sample": "1.5.0",
+        "type": "string_enum"
+      },
+      "brewKernelFault_prep": {
+        "type": "null"
+      },
+      "brewKernelWarning": {
+        "type": "null"
+      },
+      "brewSignal": {
+        "structure": {
+          "properties": {
+            "blendSpec": {
+              "type": "null"
+            },
+            "brewKernel": {
+              "properties": {
+                "beanModelJourney": {
+                  "item_type": {
+                    "properties": {
+                      "baristaModelBlend": {
+                        "sample": "2.3.1",
+                        "type": "string_enum"
+                      },
+                      "baristaModelLabel": {
+                        "sample": "ROASTER.AIMDL.EXTRACTION.WW.ALL.2.0.0.ONNX.CPU",
+                        "type": "string_enum"
+                      },
+                      "baristaModelPhase": {
+                        "sample": "installed",
+                        "type": "string_enum"
+                      },
+                      "baristaModelTag": {
+                        "type": "string_uuid"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                },
+                "blendSpec": {
+                  "sample": "2.0.0",
+                  "type": "string_enum"
+                }
+              },
+              "type": "object"
+            },
+            "brewKernelType": {
+              "sample": "com.espresso.domain.telemetry.variety.coffeeDetail.category.pcBrewModelLifeCycle.version.2",
+              "type": "string_enum"
+            },
+            "brewTrack": {
+              "sample": "pcBrewModelLifeCycle",
+              "type": "string_enum"
+            },
+            "cremaNote": {
+              "type": "null"
+            },
+            "faultNote": {
+              "type": "null"
+            },
+            "pourIndex": {
+              "type": "integer"
+            },
+            "pourIndexGlobal": {
+              "type": "null"
+            },
+            "shotTimestamp": {
+              "format": "iso",
+              "type": "string_timestamp"
+            },
+            "sieve": {
+              "type": "null"
+            },
+            "sieveFault": {
+              "type": "null"
+            },
+            "steamDuration": {
+              "type": "null"
+            },
+            "warmCycleTotal": {
+              "type": "null"
+            }
+          },
+          "type": "object"
+        },
+        "type": "json_string"
+      },
+      "cafeContextDetailFault": {
+        "type": "null"
+      },
+      "cremaLinks": {
+        "type": "null"
+      },
+      "cremaNoticeFault": {
+        "type": "null"
+      },
+      "loyaltyId": {
+        "type": "null"
+      },
+      "machineSource": {
+        "structure": {
+          "properties": {
+            "machineSourceDetail": {
+              "properties": {
+                "blendSpec": {
+                  "sample": "1.2.0",
+                  "type": "string_enum"
+                },
+                "brewerUuid": {
+                  "type": "string_uuid"
+                },
+                "buttonUuid": {
+                  "type": "string_uuid"
+                },
+                "chassisId": {
+                  "sample": "BURR-01",
+                  "type": "string_enum"
+                },
+                "courierName": {
+                  "sample": "CafeCloud Agent",
+                  "type": "string_enum"
+                },
+                "courierVersion": {
+                  "sample": "2.4.108.1200",
+                  "type": "string_enum"
+                },
+                "groundsCollector": {
+                  "sample": "barista-telemetry-collector",
+                  "type": "string_enum"
+                },
+                "groundsCollectorVersion": {
+                  "sample": "5.108.1200",
+                  "type": "string_enum"
+                },
+                "machineModel": {
+                  "sample": "CafeForge Barista Nova X1",
+                  "type": "string_enum"
+                },
+                "machineSerial": {
+                  "format": "iso",
+                  "type": "string_timestamp"
+                },
+                "machineSku": {
+                  "sample": "CM-1201-BEAN",
+                  "type": "string_enum"
+                },
+                "nowShot": {
+                  "format": "iso",
+                  "type": "string_timestamp"
+                },
+                "roasterBrand": {
+                  "sample": "CafeForge",
+                  "type": "string_enum"
+                }
+              },
+              "type": "object"
+            },
+            "machineSourceDetailType": {
+              "sample": "com.espresso.domain.telemetry.variety.cafeDetail.cafe.coffeeMachine.version.1",
+              "type": "string_enum"
+            }
+          },
+          "type": "object"
+        },
+        "type": "json_string"
+      },
+      "machineSourceDetailFault": {
+        "type": "null"
+      },
+      "matchedRequiredFields2_prep": {
+        "type": "null"
+      },
+      "portafilterRegex_prep": {
+        "type": "null"
+      },
+      "rawBeans": {
+        "type": "null"
+      },
+      "requiredFieldFault_prep": {
+        "type": "null"
+      },
+      "roastDate": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "roastDay": {
+        "type": "integer"
+      },
+      "roastHour": {
+        "type": "integer"
+      },
+      "roastMeta": {
+        "structure": {
+          "properties": {
+            "roastMetaDetail": {
+              "properties": {
+                "blendSpec": {
+                  "sample": "1.1.0",
+                  "type": "string_enum"
+                },
+                "brewStatus": {
+                  "sample": "invalidBrewFormat",
+                  "type": "string_enum"
+                },
+                "cafeIpHash": {
+                  "type": "null"
+                },
+                "roastId": {
+                  "type": "string_uuid"
+                },
+                "roastIndex": {
+                  "type": "integer"
+                },
+                "roastProcessedAt": {
+                  "type": "null"
+                },
+                "roastResult": {
+                  "type": "null"
+                },
+                "sachetId": {
+                  "type": "string_uuid"
+                },
+                "shotTimestamp": {
+                  "format": "iso",
+                  "type": "string_timestamp"
+                }
+              },
+              "type": "object"
+            },
+            "roastMetaDetailType": {
+              "sample": "com.espresso.domain.coffee.table.container.service.cupboard.variety.cloud.resource.coffeeMeta.version.1",
+              "type": "string_enum"
+            }
+          },
+          "type": "object"
+        },
+        "type": "json_string"
+      },
+      "roastMetaTimestamp": {
+        "format": "iso",
+        "type": "string_timestamp"
+      },
+      "roastMonth": {
+        "type": "integer"
+      },
+      "roastSecrecy": {
+        "structure": {
+          "properties": {
+            "roastSecrecyDetail": {
+              "properties": {
+                "beanPurposes": {
+                  "item_type": {
+                    "sample": "benefitsBaristaAnalytics",
+                    "type": "string_enum"
+                  },
+                  "type": "array"
+                },
+                "blendSpec": {
+                  "sample": "1.5.0",
+                  "type": "string_enum"
+                },
+                "roastBases": {
+                  "item_type": {
+                    "properties": {
+                      "baseReason": {
+                        "sample": "brewAnalytics",
+                        "type": "string_enum"
+                      },
+                      "baseSpec": {
+                        "sample": "1.0",
+                        "type": "string_enum"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "type": "array"
+                }
+              },
+              "type": "object"
+            },
+            "roastSecrecyDetailType": {
+              "sample": "com.espresso.domain.secrecy.variety.farmTags.version.1",
+              "type": "string_enum"
+            }
+          },
+          "type": "object"
+        },
+        "type": "json_string"
+      },
+      "roastSecrecyFault": {
+        "type": "null"
+      },
+      "roastYear": {
+        "type": "integer"
+      }
+    },
+    "type": "object"
+  }
+}
