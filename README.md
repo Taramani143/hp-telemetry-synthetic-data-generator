@@ -19,8 +19,8 @@ It generates a **20GB dataset** with **50 distinct schemas**, preserving key rea
 
 ```bash
 # Clone repo
-git clone <your-repo>
-cd <your-repo>
+git clone https://github.com/Taramani143/hp-telemetry-synthetic-data-generator.git
+cd hp-telemetry-synthetic-data-generator
 
 # Generate small sample (recommended)
 python synth_telemetry_gen.py --mode sample --size 50
