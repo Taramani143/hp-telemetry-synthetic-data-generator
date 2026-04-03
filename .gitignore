@@ -1,0 +1,5 @@
+data_generated/raw_data/
+*.log
+__pycache__/
+*.pyc
+.env
